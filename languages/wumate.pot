@@ -1,0 +1,2468 @@
+# Copyright (C) 2026 Zeireed
+# This file is distributed under the GPL-2.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: Wumate 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wumate\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-17T10:41:15+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: wumate\n"
+
+#. Plugin Name of the plugin
+#: wumate.php
+#: includes/Admin/Admin.php:178
+#: includes/Admin/Admin.php:839
+msgid "Wumate"
+msgstr ""
+
+#. Description of the plugin
+#: wumate.php
+msgid "Adds modular WooCommerce controls for shop, product, and admin pages without editing templates."
+msgstr ""
+
+#. Author of the plugin
+#: wumate.php
+msgid "Zeireed"
+msgstr ""
+
+#. Author URI of the plugin
+#: wumate.php
+msgid "https://zeireed.com/"
+msgstr ""
+
+#: includes/Admin/Admin.php:130
+#: includes/Admin/Admin.php:872
+msgid "Save changes"
+msgstr ""
+
+#: includes/Admin/Admin.php:131
+msgid "Saving…"
+msgstr ""
+
+#: includes/Admin/Admin.php:132
+msgid "Settings saved"
+msgstr ""
+
+#: includes/Admin/Admin.php:133
+msgid "Save failed. Please try again."
+msgstr ""
+
+#: includes/Admin/Admin.php:134
+msgid "You have unsaved changes. Leave anyway?"
+msgstr ""
+
+#: includes/Admin/Admin.php:135
+#: includes/Admin/Admin.php:1027
+#: includes/Admin/Admin.php:1094
+msgid "On"
+msgstr ""
+
+#: includes/Admin/Admin.php:136
+#: includes/Admin/Admin.php:1028
+#: includes/Admin/Admin.php:1094
+msgid "Off"
+msgstr ""
+
+#. translators: %s: module name
+#: includes/Admin/Admin.php:138
+#, php-format
+msgid "%s is on"
+msgstr ""
+
+#. translators: %s: module name
+#: includes/Admin/Admin.php:140
+#, php-format
+msgid "%s is off"
+msgstr ""
+
+#: includes/Admin/Admin.php:141
+msgid "Could not change the module. Please try again."
+msgstr ""
+
+#: includes/Admin/Admin.php:142
+msgid "Resetting…"
+msgstr ""
+
+#: includes/Admin/Admin.php:143
+msgid "Reset complete. Reloading…"
+msgstr ""
+
+#: includes/Admin/Admin.php:144
+msgid "Reset failed."
+msgstr ""
+
+#: includes/Admin/Admin.php:145
+msgid "No settings match your search."
+msgstr ""
+
+#. translators: 1: modules shown, 2: all modules
+#: includes/Admin/Admin.php:147
+#, php-format
+msgid "%1$d of %2$d"
+msgstr ""
+
+#: includes/Admin/Admin.php:148
+msgid "Select payment logos"
+msgstr ""
+
+#: includes/Admin/Admin.php:149
+msgid "Use selected logos"
+msgstr ""
+
+#: includes/Admin/Admin.php:168
+#: includes/Admin/Admin.php:1107
+msgid "Settings"
+msgstr ""
+
+#: includes/Admin/Admin.php:203
+#: includes/Admin/Admin.php:1002
+msgid "Modules"
+msgstr ""
+
+#: includes/Admin/Admin.php:203
+msgid "Turn features on or off."
+msgstr ""
+
+#: includes/Admin/Admin.php:204
+msgid "General"
+msgstr ""
+
+#: includes/Admin/Admin.php:204
+msgid "Settings that apply to the whole store."
+msgstr ""
+
+#: includes/Admin/Admin.php:205
+msgid "Shop"
+msgstr ""
+
+#: includes/Admin/Admin.php:205
+msgid "Shop and category pages, product cards and add to cart."
+msgstr ""
+
+#: includes/Admin/Admin.php:206
+msgid "Product Page"
+msgstr ""
+
+#: includes/Admin/Admin.php:206
+msgid "Everything shoppers see on a single product page."
+msgstr ""
+
+#: includes/Admin/Admin.php:207
+msgid "Cart & Checkout"
+msgstr ""
+
+#: includes/Admin/Admin.php:207
+msgid "Cart messages, checkout fields and notices."
+msgstr ""
+
+#: includes/Admin/Admin.php:208
+msgid "Marketing"
+msgstr ""
+
+#: includes/Admin/Admin.php:208
+msgid "Popups and timers that encourage shoppers to buy."
+msgstr ""
+
+#: includes/Admin/Admin.php:209
+msgid "Offers & Rules"
+msgstr ""
+
+#: includes/Admin/Admin.php:209
+msgid "Deals, gifts, discounts and IF/THEN rules."
+msgstr ""
+
+#: includes/Admin/Admin.php:210
+msgid "Tools"
+msgstr ""
+
+#: includes/Admin/Admin.php:210
+msgid "Import, export, recommended settings and uninstall."
+msgstr ""
+
+#: includes/Admin/Admin.php:288
+msgid "Admin Toolbar"
+msgstr ""
+
+#: includes/Admin/Admin.php:289
+msgid "Quick links in the black WordPress toolbar at the top of every admin page."
+msgstr ""
+
+#: includes/Admin/Admin.php:291
+msgid "WooCommerce Shortcut"
+msgstr ""
+
+#: includes/Admin/Admin.php:291
+msgid "Adds a WooCommerce menu, with all its pages, to the admin toolbar."
+msgstr ""
+
+#: includes/Admin/Admin.php:292
+msgid "Products Shortcut"
+msgstr ""
+
+#: includes/Admin/Admin.php:292
+msgid "Adds a Products menu, with all its pages, to the admin toolbar."
+msgstr ""
+
+#: includes/Admin/Admin.php:297
+#: includes/Admin/module-meta.php:28
+msgid "Shop Layout"
+msgstr ""
+
+#: includes/Admin/Admin.php:298
+msgid "How products are laid out on shop and category pages."
+msgstr ""
+
+#: includes/Admin/Admin.php:300
+msgid "Products Per Page"
+msgstr ""
+
+#: includes/Admin/Admin.php:300
+msgid "How many products each shop and category page shows."
+msgstr ""
+
+#: includes/Admin/Admin.php:301
+msgid "Columns"
+msgstr ""
+
+#: includes/Admin/Admin.php:301
+msgid "Products per row. Some themes set their own column count."
+msgstr ""
+
+#: includes/Admin/Admin.php:302
+msgid "Hide Result Count"
+msgstr ""
+
+#: includes/Admin/Admin.php:302
+msgid "Removes the \"Showing 1–12 of 40 results\" text above the products."
+msgstr ""
+
+#: includes/Admin/Admin.php:303
+msgid "Hide Sorting Dropdown"
+msgstr ""
+
+#: includes/Admin/Admin.php:303
+msgid "Removes the \"Default sorting\" dropdown above the products."
+msgstr ""
+
+#: includes/Admin/Admin.php:308
+#: includes/Admin/module-meta.php:36
+msgid "Product Page Elements"
+msgstr ""
+
+#: includes/Admin/Admin.php:309
+msgid "Turn off any part of the product page you do not want to show."
+msgstr ""
+
+#: includes/Admin/Admin.php:311
+msgid "Title"
+msgstr ""
+
+#: includes/Admin/Admin.php:312
+msgid "Price"
+msgstr ""
+
+#: includes/Admin/Admin.php:313
+msgid "Short Description"
+msgstr ""
+
+#: includes/Admin/Admin.php:314
+msgid "Add To Cart Button"
+msgstr ""
+
+#: includes/Admin/Admin.php:315
+msgid "Stock Status"
+msgstr ""
+
+#: includes/Admin/Admin.php:315
+msgid "The \"In stock\" / \"Out of stock\" line."
+msgstr ""
+
+#: includes/Admin/Admin.php:316
+msgid "Sharing Icons"
+msgstr ""
+
+#: includes/Admin/Admin.php:316
+msgid "Social sharing icons added by your theme or a sharing plugin."
+msgstr ""
+
+#: includes/Admin/Admin.php:317
+msgid "Product Meta"
+msgstr ""
+
+#: includes/Admin/Admin.php:317
+msgid "The block with SKU, categories and tags. Turn it on to choose its parts."
+msgstr ""
+
+#: includes/Admin/Admin.php:318
+msgid "SKU"
+msgstr ""
+
+#: includes/Admin/Admin.php:319
+msgid "Categories"
+msgstr ""
+
+#: includes/Admin/Admin.php:320
+msgid "Tags"
+msgstr ""
+
+#: includes/Admin/Admin.php:416
+msgid "Nothing to set up here yet. Turn on a module in this section on the Modules screen."
+msgstr ""
+
+#. translators: %s: section name, e.g. "Shop"
+#: includes/Admin/Admin.php:434
+#, php-format
+msgid "%s settings"
+msgstr ""
+
+#: includes/Admin/Admin.php:501
+#: includes/Admin/Admin.php:608
+#: includes/Admin/Admin.php:659
+#: includes/Admin/Recommended.php:116
+#: includes/Admin/SettingsTools.php:132
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/Admin/Admin.php:515
+msgid "Settings saved."
+msgstr ""
+
+#: includes/Admin/Admin.php:646
+msgid "Settings reset."
+msgstr ""
+
+#: includes/Admin/Admin.php:669
+msgid "Unknown module."
+msgstr ""
+
+#: includes/Admin/Admin.php:688
+msgid "Could not save the module state."
+msgstr ""
+
+#: includes/Admin/Admin.php:780
+msgid "WooCommerce"
+msgstr ""
+
+#: includes/Admin/Admin.php:793
+msgid "Products"
+msgstr ""
+
+#: includes/Admin/Admin.php:849
+msgid "Search settings…"
+msgstr ""
+
+#: includes/Admin/Admin.php:850
+msgid "Search settings"
+msgstr ""
+
+#: includes/Admin/Admin.php:860
+msgid "Unsaved changes"
+msgstr ""
+
+#: includes/Admin/Admin.php:866
+msgid "Documentation"
+msgstr ""
+
+#: includes/Admin/Admin.php:869
+msgid "Documentation (opens in a new tab)"
+msgstr ""
+
+#: includes/Admin/Admin.php:877
+msgid "Wumate sections"
+msgstr ""
+
+#: includes/Admin/Admin.php:920
+msgid "Reset all settings?"
+msgstr ""
+
+#: includes/Admin/Admin.php:921
+#: includes/Admin/Recommended.php:227
+#: includes/Admin/SettingsTools.php:269
+#: includes/Core/functions.php:940
+#: includes/Core/functions.php:1037
+#: includes/Core/PopupEngine.php:79
+#: includes/Core/RuleDebugger.php:131
+#: includes/Features/AddToCart/Frontend.php:360
+msgid "Close"
+msgstr ""
+
+#: includes/Admin/Admin.php:925
+msgid "Every Wumate setting goes back to its default. This cannot be undone. Export your settings first if you may want them back."
+msgstr ""
+
+#: includes/Admin/Admin.php:928
+msgid "Cancel"
+msgstr ""
+
+#: includes/Admin/Admin.php:929
+msgid "Yes, reset"
+msgstr ""
+
+#: includes/Admin/Admin.php:956
+msgid "No modules registered."
+msgstr ""
+
+#: includes/Admin/Admin.php:1004
+msgid "Turn features on or off. Changes here are saved straight away."
+msgstr ""
+
+#. translators: 1: number of modules that are on, 2: number of modules
+#: includes/Admin/Admin.php:1011
+#, php-format
+msgid "%1$s of %2$s on"
+msgstr ""
+
+#: includes/Admin/Admin.php:1022
+msgid "Search modules…"
+msgstr ""
+
+#: includes/Admin/Admin.php:1022
+msgid "Search modules"
+msgstr ""
+
+#: includes/Admin/Admin.php:1025
+msgid "Show modules"
+msgstr ""
+
+#: includes/Admin/Admin.php:1026
+#: includes/Features/ShopFilters/Frontend.php:191
+msgid "All"
+msgstr ""
+
+#: includes/Admin/Admin.php:1032
+msgid "No modules match your search."
+msgstr ""
+
+#: includes/Admin/Admin.php:1039
+msgid "Other"
+msgstr ""
+
+#. translators: %s: module name
+#: includes/Admin/Admin.php:1085
+#, php-format
+msgid "Turn %s on or off"
+msgstr ""
+
+#: includes/Admin/Admin.php:1097
+msgid "This module needs WooCommerce or another Wumate module that is not active."
+msgstr ""
+
+#: includes/Admin/Admin.php:1098
+msgid "Needs another module"
+msgstr ""
+
+#: includes/Admin/Admin.php:1112
+msgid "Turn on to set up"
+msgstr ""
+
+#: includes/Admin/module-meta.php:28
+msgid "Products per page, columns, result count and sorting on shop pages."
+msgstr ""
+
+#: includes/Admin/module-meta.php:29
+msgid "Shop Loop"
+msgstr ""
+
+#: includes/Admin/module-meta.php:29
+msgid "Choose what product cards show on shop and category pages."
+msgstr ""
+
+#: includes/Admin/module-meta.php:30
+msgid "Product Badges"
+msgstr ""
+
+#: includes/Admin/module-meta.php:30
+msgid "Sale, New, Low stock and custom badges on product images."
+msgstr ""
+
+#: includes/Admin/module-meta.php:31
+msgid "Image Hover Effects"
+msgstr ""
+
+#: includes/Admin/module-meta.php:31
+msgid "Second image, zoom or overlay when shoppers hover a product card."
+msgstr ""
+
+#: includes/Admin/module-meta.php:32
+msgid "Add To Cart"
+msgstr ""
+
+#: includes/Admin/module-meta.php:32
+msgid "Button labels and the side cart panel that opens after add to cart."
+msgstr ""
+
+#: includes/Admin/module-meta.php:33
+msgid "Shop Filters"
+msgstr ""
+
+#: includes/Admin/module-meta.php:33
+msgid "Search and taxonomy filter widgets for shop sidebars (Appearance → Widgets)."
+msgstr ""
+
+#: includes/Admin/module-meta.php:36
+msgid "Show or hide the title, price, stock, meta and sharing on product pages."
+msgstr ""
+
+#: includes/Admin/module-meta.php:37
+#: includes/Features/BuyNow/Frontend.php:82
+msgid "Buy Now"
+msgstr ""
+
+#: includes/Admin/module-meta.php:37
+msgid "A button that adds the product and goes straight to checkout."
+msgstr ""
+
+#: includes/Admin/module-meta.php:38
+msgid "Sticky Add To Cart"
+msgstr ""
+
+#: includes/Admin/module-meta.php:38
+msgid "A bar with price and button that follows shoppers down the product page."
+msgstr ""
+
+#: includes/Admin/module-meta.php:39
+#: includes/Features/StockUrgency/Frontend.php:91
+msgid "Stock Urgency"
+msgstr ""
+
+#: includes/Admin/module-meta.php:39
+msgid "\"Only X left\" messages from real stock levels."
+msgstr ""
+
+#: includes/Admin/module-meta.php:40
+msgid "Delivery Estimate"
+msgstr ""
+
+#: includes/Admin/module-meta.php:40
+msgid "Shows an estimated delivery date on product pages."
+msgstr ""
+
+#: includes/Admin/module-meta.php:41
+msgid "Trust Badges"
+msgstr ""
+
+#: includes/Admin/module-meta.php:41
+msgid "Secure checkout, returns and payment logos under the add to cart button."
+msgstr ""
+
+#: includes/Admin/module-meta.php:42
+#: includes/Features/SizeChart/Frontend.php:292
+msgid "Size Chart"
+msgstr ""
+
+#: includes/Admin/module-meta.php:42
+msgid "A size table popup, globally, per category or per product."
+msgstr ""
+
+#: includes/Admin/module-meta.php:43
+msgid "Product FAQ"
+msgstr ""
+
+#: includes/Admin/module-meta.php:43
+msgid "An FAQ tab on product pages, with FAQ schema."
+msgstr ""
+
+#: includes/Admin/module-meta.php:44
+msgid "Custom Product Tabs"
+msgstr ""
+
+#: includes/Admin/module-meta.php:44
+msgid "Add your own tabs to product pages, globally or per product."
+msgstr ""
+
+#: includes/Admin/module-meta.php:45
+msgid "Recently Viewed"
+msgstr ""
+
+#: includes/Admin/module-meta.php:45
+msgid "A slider of products the shopper looked at earlier."
+msgstr ""
+
+#: includes/Admin/module-meta.php:48
+msgid "Free Shipping Bar"
+msgstr ""
+
+#: includes/Admin/module-meta.php:48
+msgid "Shows how much more to spend for free shipping, live in the cart."
+msgstr ""
+
+#: includes/Admin/module-meta.php:49
+msgid "Cart Notices"
+msgstr ""
+
+#: includes/Admin/module-meta.php:49
+msgid "Messages in the cart based on total, products or customer role."
+msgstr ""
+
+#: includes/Admin/module-meta.php:50
+msgid "Checkout Notices"
+msgstr ""
+
+#: includes/Admin/module-meta.php:50
+msgid "Messages at the top of the checkout page."
+msgstr ""
+
+#: includes/Admin/module-meta.php:51
+msgid "Checkout Fields"
+msgstr ""
+
+#: includes/Admin/module-meta.php:51
+msgid "Rename, reorder, hide or require checkout fields."
+msgstr ""
+
+#: includes/Admin/module-meta.php:52
+msgid "Delivery Instructions"
+msgstr ""
+
+#: includes/Admin/module-meta.php:52
+msgid "A delivery notes field at checkout, saved to the order and emails."
+msgstr ""
+
+#: includes/Admin/module-meta.php:53
+msgid "Terms Label"
+msgstr ""
+
+#: includes/Admin/module-meta.php:53
+msgid "Change the text of the terms and conditions checkbox."
+msgstr ""
+
+#: includes/Admin/module-meta.php:56
+msgid "Countdown Timer"
+msgstr ""
+
+#: includes/Admin/module-meta.php:56
+msgid "A sale countdown on product pages and shop cards."
+msgstr ""
+
+#: includes/Admin/module-meta.php:57
+msgid "Cross-Sell Popup"
+msgstr ""
+
+#: includes/Admin/module-meta.php:57
+msgid "Suggests more products right after add to cart."
+msgstr ""
+
+#: includes/Admin/module-meta.php:58
+msgid "Exit Intent Popup"
+msgstr ""
+
+#: includes/Admin/module-meta.php:58
+msgid "A popup, with an optional coupon, when shoppers are about to leave."
+msgstr ""
+
+#: includes/Admin/module-meta.php:61
+msgid "BOGO Deals"
+msgstr ""
+
+#: includes/Admin/module-meta.php:61
+msgid "Buy X, get Y deals applied as a cart discount."
+msgstr ""
+
+#: includes/Admin/module-meta.php:62
+#: includes/Features/FirstOrderDiscount/Frontend.php:117
+msgid "First Order Discount"
+msgstr ""
+
+#: includes/Admin/module-meta.php:62
+msgid "A coupon for customers placing their first order."
+msgstr ""
+
+#: includes/Admin/module-meta.php:63
+#: includes/Features/FreeGift/Frontend.php:127
+#: includes/Features/FreeGift/Frontend.php:222
+#: includes/Features/FreeGift/Frontend.php:246
+msgid "Free Gift"
+msgstr ""
+
+#: includes/Admin/module-meta.php:63
+msgid "Adds a free product when the cart reaches a total."
+msgstr ""
+
+#: includes/Admin/module-meta.php:64
+msgid "Smart Rules"
+msgstr ""
+
+#: includes/Admin/module-meta.php:64
+msgid "IF/THEN rules that show badges, messages or popups, or apply discounts."
+msgstr ""
+
+#: includes/Admin/Recommended.php:42
+msgid "Performance Mode"
+msgstr ""
+
+#: includes/Admin/Recommended.php:43
+msgid "Wumate's scripts load at the end of the page."
+msgstr ""
+
+#: includes/Admin/Recommended.php:48
+msgid "Sale and low stock badges"
+msgstr ""
+
+#: includes/Admin/Recommended.php:49
+msgid "Product cards show the discount and \"Only X left\" (real stock)."
+msgstr ""
+
+#: includes/Admin/Recommended.php:54
+msgid "Stock urgency message"
+msgstr ""
+
+#: includes/Admin/Recommended.php:55
+msgid "\"Only X left in stock!\" on product pages, from real stock. (The random \"people viewing\" message is not turned on.)"
+msgstr ""
+
+#: includes/Admin/Recommended.php:60
+msgid "Free shipping progress bar"
+msgstr ""
+
+#: includes/Admin/Recommended.php:61
+msgid "Shows how much more is needed for free shipping (uses your Free shipping method's minimum; hidden when there is none)."
+msgstr ""
+
+#: includes/Admin/Recommended.php:66
+msgid "Delivery estimate"
+msgstr ""
+
+#: includes/Admin/Recommended.php:67
+msgid "An estimated delivery date range on product pages (business days)."
+msgstr ""
+
+#: includes/Admin/Recommended.php:72
+msgid "Trust badges"
+msgstr ""
+
+#: includes/Admin/Recommended.php:73
+msgid "Secure checkout / returns badges below the add to cart button."
+msgstr ""
+
+#: includes/Admin/Recommended.php:78
+msgid "Sticky add to cart bar"
+msgstr ""
+
+#: includes/Admin/Recommended.php:79
+msgid "Keeps the add to cart button in reach on long product pages."
+msgstr ""
+
+#: includes/Admin/Recommended.php:84
+msgid "Recently viewed products"
+msgstr ""
+
+#: includes/Admin/Recommended.php:85
+msgid "Lets shoppers get back to products they looked at."
+msgstr ""
+
+#: includes/Admin/Recommended.php:134
+msgid "Recommended settings applied."
+msgstr ""
+
+#: includes/Admin/Recommended.php:150
+msgid "Applying…"
+msgstr ""
+
+#: includes/Admin/Recommended.php:151
+#: includes/Admin/SettingsTools.php:84
+msgid "Something went wrong. Nothing was changed."
+msgstr ""
+
+#: includes/Admin/Recommended.php:167
+msgid "New to Wumate? Start with the recommended settings — one click, and you can change everything afterwards."
+msgstr ""
+
+#: includes/Admin/Recommended.php:169
+msgid "See recommended settings"
+msgstr ""
+
+#: includes/Admin/Recommended.php:193
+msgid "Recommended settings for new stores"
+msgstr ""
+
+#: includes/Admin/Recommended.php:194
+msgid "A sensible starting point: features that help most stores and use your real store data. Applying switches these on and leaves every other setting as it is; you can change or turn off anything afterwards."
+msgstr ""
+
+#: includes/Admin/Recommended.php:196
+msgid "Feature"
+msgstr ""
+
+#: includes/Admin/Recommended.php:196
+msgid "Why"
+msgstr ""
+
+#: includes/Admin/Recommended.php:196
+msgid "Now"
+msgstr ""
+
+#: includes/Admin/Recommended.php:208
+msgid "Already on"
+msgstr ""
+
+#: includes/Admin/Recommended.php:208
+msgid "Will be turned on"
+msgstr ""
+
+#: includes/Admin/Recommended.php:215
+msgid "Apply recommended settings"
+msgstr ""
+
+#: includes/Admin/Recommended.php:215
+msgid "All recommended settings are on"
+msgstr ""
+
+#: includes/Admin/Recommended.php:226
+msgid "Apply recommended settings?"
+msgstr ""
+
+#. translators: %d: number of features
+#: includes/Admin/Recommended.php:234
+#, php-format
+msgid "%d feature will be turned on. Your other settings are not changed."
+msgid_plural "%d features will be turned on. Your other settings are not changed."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/Recommended.php:240
+#: includes/Admin/SettingsTools.php:277
+msgid "No"
+msgstr ""
+
+#: includes/Admin/Recommended.php:241
+msgid "Yes, apply"
+msgstr ""
+
+#: includes/Admin/SettingsTools.php:52
+msgid "not saved yet"
+msgstr ""
+
+#. translators: 1: plugin version, 2: date and time
+#: includes/Admin/SettingsTools.php:61
+#, php-format
+msgid "Wumate %1$s · Settings last saved: %2$s"
+msgstr ""
+
+#: includes/Admin/SettingsTools.php:80
+msgid "Preparing file…"
+msgstr ""
+
+#: includes/Admin/SettingsTools.php:81
+msgid "Settings file downloaded."
+msgstr ""
+
+#: includes/Admin/SettingsTools.php:82
+msgid "Importing…"
+msgstr ""
+
+#: includes/Admin/SettingsTools.php:83
+#: includes/Admin/SettingsTools.php:159
+msgid "This is not a Wumate settings file (expected a .json file exported from Wumate)."
+msgstr ""
+
+#: includes/Admin/SettingsTools.php:85
+msgid "Reloading…"
+msgstr ""
+
+#: includes/Admin/SettingsTools.php:181
+msgid "The file has no Wumate settings that can be imported. Nothing was changed."
+msgstr ""
+
+#. translators: %d: number of settings
+#: includes/Admin/SettingsTools.php:197
+#, php-format
+msgid "%d setting imported."
+msgid_plural "%d settings imported."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of keys
+#: includes/Admin/SettingsTools.php:201
+#, php-format
+msgid "%d unknown key was skipped."
+msgid_plural "%d unknown keys were skipped."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/SettingsTools.php:230
+#: includes/Admin/SettingsTools.php:232
+msgid "Export settings"
+msgstr ""
+
+#: includes/Admin/SettingsTools.php:231
+msgid "Download all Wumate settings (including which modules are on) as a .json file — as a backup, or to copy them to another site."
+msgstr ""
+
+#: includes/Admin/SettingsTools.php:237
+#: includes/Admin/SettingsTools.php:241
+msgid "Import settings"
+msgstr ""
+
+#: includes/Admin/SettingsTools.php:238
+msgid "Upload a file exported from Wumate. Every setting in the file replaces the current one; unknown keys are skipped."
+msgstr ""
+
+#: includes/Admin/SettingsTools.php:240
+msgid "Settings file"
+msgstr ""
+
+#: includes/Admin/SettingsTools.php:247
+msgid "Reset all settings"
+msgstr ""
+
+#: includes/Admin/SettingsTools.php:248
+msgid "Put every Wumate setting back to its default. Export your settings first if you may want them back."
+msgstr ""
+
+#: includes/Admin/SettingsTools.php:249
+msgid "Reset all settings…"
+msgstr ""
+
+#. translators: 1: plugin version, 2: date and time
+#: includes/Admin/SettingsTools.php:256
+#, php-format
+msgid "Wumate version %1$s · Settings last saved: %2$s"
+msgstr ""
+
+#: includes/Admin/SettingsTools.php:268
+msgid "Import settings?"
+msgstr ""
+
+#: includes/Admin/SettingsTools.php:273
+msgid "This will overwrite your current settings with the ones in the file. This cannot be undone — export your current settings first if you may want them back."
+msgstr ""
+
+#: includes/Admin/SettingsTools.php:278
+msgid "Yes, import"
+msgstr ""
+
+#: includes/class-wumate.php:119
+msgid "Wumate requires WooCommerce. Its WooCommerce features stay inactive until WooCommerce is installed and active."
+msgstr ""
+
+#: includes/Core/functions.php:356
+msgid "Choose badge icon"
+msgstr ""
+
+#: includes/Core/functions.php:357
+msgid "Use this icon"
+msgstr ""
+
+#: includes/Core/functions.php:358
+msgid "Custom badge"
+msgstr ""
+
+#: includes/Core/functions.php:359
+#: includes/Core/functions.php:550
+msgid "Choose image"
+msgstr ""
+
+#: includes/Core/functions.php:360
+msgid "Use this image"
+msgstr ""
+
+#: includes/Core/functions.php:481
+#: includes/Core/functions.php:966
+#: includes/Core/functions.php:1066
+msgid "Search for a product…"
+msgstr ""
+
+#: includes/Core/functions.php:552
+#: includes/Core/functions.php:1038
+msgid "Remove"
+msgstr ""
+
+#: includes/Core/functions.php:939
+#: includes/Core/functions.php:1037
+msgid "Edit"
+msgstr ""
+
+#: includes/Core/functions.php:941
+#: includes/Core/functions.php:1036
+msgid "(untitled)"
+msgstr ""
+
+#: includes/Core/functions.php:942
+msgid "Remove this item?"
+msgstr ""
+
+#: includes/Core/functions.php:943
+msgid "Add row"
+msgstr ""
+
+#: includes/Core/functions.php:944
+msgid "Add column"
+msgstr ""
+
+#: includes/Core/functions.php:945
+msgid "Remove row"
+msgstr ""
+
+#: includes/Core/functions.php:946
+msgid "Remove column"
+msgstr ""
+
+#: includes/Core/functions.php:947
+msgid "Header"
+msgstr ""
+
+#: includes/Core/functions.php:948
+#: includes/Core/functions.php:952
+msgid "row"
+msgstr ""
+
+#: includes/Core/functions.php:949
+msgid "Size"
+msgstr ""
+
+#: includes/Core/functions.php:950
+msgid "Column name"
+msgstr ""
+
+#: includes/Core/functions.php:951
+msgid "e.g. M"
+msgstr ""
+
+#: includes/Core/functions.php:953
+msgid "rows"
+msgstr ""
+
+#: includes/Core/functions.php:954
+msgid "column"
+msgstr ""
+
+#: includes/Core/functions.php:955
+msgid "columns"
+msgstr ""
+
+#: includes/Core/functions.php:956
+msgid "Replace this product's table with the global chart?"
+msgstr ""
+
+#: includes/Core/functions.php:963
+msgid "Add condition"
+msgstr ""
+
+#: includes/Core/functions.php:964
+msgid "Remove condition"
+msgstr ""
+
+#: includes/Core/functions.php:965
+msgid "No conditions yet — the action always runs."
+msgstr ""
+
+#: includes/Core/functions.php:967
+msgid "Choose…"
+msgstr ""
+
+#: includes/Core/functions.php:968
+msgid "from"
+msgstr ""
+
+#: includes/Core/functions.php:969
+msgid "to"
+msgstr ""
+
+#: includes/Core/functions.php:1011
+msgid "Add item"
+msgstr ""
+
+#: includes/Core/functions.php:1380
+#: includes/Features/SmartRules/Frontend.php:231
+msgid "Discount"
+msgstr ""
+
+#: includes/Core/functions.php:1412
+#: includes/Features/CartNotices/Frontend.php:261
+#: includes/Features/CheckoutFieldEditor/Frontend.php:467
+msgid "Guest (not logged in)"
+msgstr ""
+
+#: includes/Core/RuleDebugger.php:105
+msgid "Wumate Rules"
+msgstr ""
+
+#. translators: 1: matched rules, 2: evaluated rules
+#: includes/Core/RuleDebugger.php:125
+#, php-format
+msgid "Wumate Rules: %1$d / %2$d matched"
+msgstr ""
+
+#: includes/Core/RuleDebugger.php:127
+msgid "Wumate rule debugger"
+msgstr ""
+
+#: includes/Core/RuleDebugger.php:128
+msgid "Wumate Rule Debugger"
+msgstr ""
+
+#: includes/Core/RuleDebugger.php:129
+msgid "Only store managers see this."
+msgstr ""
+
+#: includes/Core/RuleDebugger.php:130
+msgid "Clear log"
+msgstr ""
+
+#: includes/Core/RuleDebugger.php:135
+msgid "Evaluated on this page"
+msgstr ""
+
+#: includes/Core/RuleDebugger.php:137
+msgid "No rules were evaluated on this page."
+msgstr ""
+
+#: includes/Core/RuleDebugger.php:138
+msgid "Earlier in this session"
+msgstr ""
+
+#: includes/Core/RuleDebugger.php:140
+msgid "Nothing yet."
+msgstr ""
+
+#: includes/Core/RuleDebugger.php:144
+#: includes/Features/SmartRules/Frontend.php:396
+msgid "Rules"
+msgstr ""
+
+#: includes/Core/RuleDebugger.php:179
+#: includes/Core/RulesEngine.php:456
+#: includes/Features/CheckoutFieldEditor/Frontend.php:504
+msgid "Cart subtotal"
+msgstr ""
+
+#: includes/Core/RuleDebugger.php:180
+msgid "Products in cart"
+msgstr ""
+
+#: includes/Core/RuleDebugger.php:181
+msgid "Lowest stock in cart"
+msgstr ""
+
+#: includes/Core/RuleDebugger.php:182
+#: includes/Core/RulesEngine.php:459
+#: includes/Features/CheckoutFieldEditor/Frontend.php:506
+msgid "User role"
+msgstr ""
+
+#: includes/Core/RuleDebugger.php:183
+msgid "Orders placed"
+msgstr ""
+
+#: includes/Core/RuleDebugger.php:184
+msgid "Site time"
+msgstr ""
+
+#: includes/Core/RuleDebugger.php:208
+msgid "Matched"
+msgstr ""
+
+#: includes/Core/RuleDebugger.php:208
+msgid "Not matched"
+msgstr ""
+
+#. translators: 1: "all"/"any", 2: page path, 3: time ago
+#: includes/Core/RuleDebugger.php:225
+#, php-format
+msgid "Needs %1$s · %2$s · %3$s ago"
+msgstr ""
+
+#: includes/Core/RuleDebugger.php:226
+msgid "any condition"
+msgstr ""
+
+#: includes/Core/RuleDebugger.php:226
+msgid "all conditions"
+msgstr ""
+
+#: includes/Core/RuleDebugger.php:276
+msgid "Your latest store session"
+msgstr ""
+
+#: includes/Core/RuleDebugger.php:279
+msgid "Turn the debugger on, save, then browse your store (product pages, cart, checkout). The rules checked while you browse are listed here and in the admin bar on the store."
+msgstr ""
+
+#: includes/Core/RuleDebugger.php:286
+msgid "Nothing recorded yet."
+msgstr ""
+
+#: includes/Core/RulesEngine.php:298
+msgid "No conditions (always matches)"
+msgstr ""
+
+#: includes/Core/RulesEngine.php:354
+msgid "cart update"
+msgstr ""
+
+#: includes/Core/RulesEngine.php:457
+msgid "Product"
+msgstr ""
+
+#: includes/Core/RulesEngine.php:458
+msgid "Product category"
+msgstr ""
+
+#: includes/Core/RulesEngine.php:460
+msgid "Orders placed by the customer"
+msgstr ""
+
+#: includes/Core/RulesEngine.php:461
+msgid "Date / time range"
+msgstr ""
+
+#: includes/Core/RulesEngine.php:462
+msgid "Time of day"
+msgstr ""
+
+#: includes/Core/RulesEngine.php:463
+msgid "Stock level"
+msgstr ""
+
+#: includes/Core/RulesEngine.php:469
+#: includes/Features/CheckoutFieldEditor/Frontend.php:490
+msgid "is"
+msgstr ""
+
+#: includes/Core/RulesEngine.php:470
+#: includes/Features/CheckoutFieldEditor/Frontend.php:491
+msgid "is not"
+msgstr ""
+
+#: includes/Core/RulesEngine.php:471
+msgid "more than"
+msgstr ""
+
+#: includes/Core/RulesEngine.php:472
+msgid "at least"
+msgstr ""
+
+#: includes/Core/RulesEngine.php:473
+#: includes/Features/CheckoutFieldEditor/Frontend.php:493
+msgid "less than"
+msgstr ""
+
+#: includes/Core/RulesEngine.php:474
+msgid "at most"
+msgstr ""
+
+#: includes/Core/RulesEngine.php:475
+msgid "exactly"
+msgstr ""
+
+#: includes/Core/RulesEngine.php:476
+msgid "is within"
+msgstr ""
+
+#: includes/Core/RulesEngine.php:477
+msgid "is outside"
+msgstr ""
+
+#: includes/Features/AddToCart/Frontend.php:113
+#: includes/Features/AddToCart/Frontend.php:142
+msgid "Add to cart"
+msgstr ""
+
+#: includes/Features/AddToCart/Frontend.php:185
+msgid "Invalid product."
+msgstr ""
+
+#: includes/Features/AddToCart/Frontend.php:189
+#: includes/Features/AddToCart/Frontend.php:244
+#: includes/Features/AddToCart/Frontend.php:283
+msgid "Cart not available."
+msgstr ""
+
+#: includes/Features/AddToCart/Frontend.php:194
+msgid "Unable to add to cart."
+msgstr ""
+
+#: includes/Features/AddToCart/Frontend.php:200
+msgid "Added to cart"
+msgstr ""
+
+#: includes/Features/AddToCart/Frontend.php:240
+#: includes/Features/AddToCart/Frontend.php:279
+msgid "Invalid request."
+msgstr ""
+
+#: includes/Features/AddToCart/Frontend.php:249
+msgid "Item not found."
+msgstr ""
+
+#: includes/Features/AddToCart/Frontend.php:260
+msgid "This quantity can't be changed."
+msgstr ""
+
+#: includes/Features/AddToCart/Frontend.php:288
+msgid "This item can't be removed on its own."
+msgstr ""
+
+#: includes/Features/AddToCart/Frontend.php:355
+msgid "Cart Summary"
+msgstr ""
+
+#: includes/Features/AddToCart/Frontend.php:368
+msgid "View Cart"
+msgstr ""
+
+#: includes/Features/AddToCart/Frontend.php:371
+msgid "Checkout"
+msgstr ""
+
+#: includes/Features/AddToCart/Frontend.php:392
+msgid "Your cart is empty."
+msgstr ""
+
+#: includes/Features/AddToCart/Frontend.php:436
+msgid "Decrease quantity"
+msgstr ""
+
+#. translators: %s: product name
+#: includes/Features/AddToCart/Frontend.php:438
+#, php-format
+msgid "Quantity of %s"
+msgstr ""
+
+#: includes/Features/AddToCart/Frontend.php:439
+msgid "Increase quantity"
+msgstr ""
+
+#. translators: %s: quantity
+#: includes/Features/AddToCart/Frontend.php:443
+#, php-format
+msgid "Qty: %s"
+msgstr ""
+
+#: includes/Features/AddToCart/Frontend.php:452
+msgid "Remove item"
+msgstr ""
+
+#: includes/Features/AddToCart/Frontend.php:460
+msgid "Subtotal"
+msgstr ""
+
+#: includes/Features/AddToCart/Frontend.php:461
+msgid "Shipping and taxes calculated at checkout."
+msgstr ""
+
+#. translators: %s: name of another side cart plugin
+#: includes/Features/AddToCart/Frontend.php:548
+#, php-format
+msgid "%s is also active. While the Cart Summary Panel or the Cross-Sell Popup is on, its side cart no longer opens by itself after add to cart (so only Wumate's opens); its cart icon still opens it. Its settings are not changed."
+msgstr ""
+
+#. translators: 1: buy quantity, 2: free quantity
+#: includes/Features/BOGO/Frontend.php:121
+#, php-format
+msgid "Buy %1$d Get %2$d Free"
+msgstr ""
+
+#. translators: 1: buy quantity, 2: quantity, 3: percent
+#: includes/Features/BOGO/Frontend.php:123
+#, php-format
+msgid "Buy %1$d Get %2$d at %3$d%% off"
+msgstr ""
+
+#. translators: 1: items in cart, 2: needed
+#: includes/Features/BOGO/Frontend.php:210
+#: includes/Features/BOGO/Frontend.php:231
+#, php-format
+msgid "Qualifying items in cart: %1$d (needs %2$d)"
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:234
+msgid "Free product is in the cart"
+msgstr ""
+
+#. translators: %s: deal name
+#: includes/Features/BOGO/Frontend.php:247
+#, php-format
+msgid "BOGO: %s"
+msgstr ""
+
+#. translators: %d: number of items
+#: includes/Features/BOGO/Frontend.php:251
+#, php-format
+msgid "%d item discounted"
+msgid_plural "%d items discounted"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Features/BOGO/Frontend.php:308
+msgid "one"
+msgstr ""
+
+#. translators: 1: deal name, 2: amount saved
+#: includes/Features/BOGO/Frontend.php:318
+#, php-format
+msgid "%1$s applied — you save %2$s."
+msgstr ""
+
+#. translators: 1: product name, 2: quantity
+#: includes/Features/BOGO/Frontend.php:322
+#, php-format
+msgid "Add %1$s to your cart — you get %2$d free with this deal."
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:325
+msgid "{name}: add {remaining} more to get {get} free!"
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:428
+msgid "Deals"
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:430
+msgid "Same products: with \"Buy 2 Get 1\", every 3 qualifying items make the cheapest one free. Different product: every 2 qualifying items make 1 of the free product free (the customer adds it to the cart)."
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:437
+msgid "Add deal"
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:439
+msgid "Deal name (shown in the cart totals)"
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:439
+msgid "e.g. Buy 2 Get 1 Free"
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:440
+msgid "Buy: these products"
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:441
+msgid "Buy: or products in these categories"
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:441
+msgid "Any category"
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:441
+msgid "Leave both empty for any product."
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:442
+msgid "Buy quantity (X)"
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:443
+msgid "Get"
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:443
+msgid "More of the same products"
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:443
+msgid "A different product"
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:444
+msgid "Free product (for \"A different product\")"
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:445
+msgid "Get quantity (Y)"
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:446
+msgid "Discount on those items (%)"
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:446
+msgid "100 = free. 50 = half price."
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:447
+msgid "Repeat (buy 4 get 2, buy 6 get 3…)"
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:448
+msgid "Cart message while the deal is not reached yet"
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:448
+msgid "Default: \"{name}: add {remaining} more to get {get} free!\" — {remaining} = items still needed, {buy}, {get}, {free_product}, {name}."
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:449
+msgid "Show the deal name on product pages it applies to"
+msgstr ""
+
+#: includes/Features/BOGO/Frontend.php:450
+#: includes/Features/CartNotices/Frontend.php:283
+#: includes/Features/CheckoutFieldEditor/Frontend.php:569
+#: includes/Features/CheckoutNotices/Frontend.php:150
+#: includes/Features/ProductTabs/Frontend.php:205
+#: includes/Features/SmartRules/Frontend.php:426
+msgid "Enabled"
+msgstr ""
+
+#: includes/Features/BuyNow/Frontend.php:125
+#: includes/Features/BuyNow/Frontend.php:246
+msgid "Please select some product options before buying."
+msgstr ""
+
+#: includes/Features/BuyNow/Frontend.php:126
+#: includes/Features/BuyNow/Frontend.php:273
+msgid "Sorry, this product could not be added to your cart."
+msgstr ""
+
+#: includes/Features/BuyNow/Frontend.php:237
+msgid "Sorry, this product cannot be purchased."
+msgstr ""
+
+#. translators: %s: start of the notice text
+#: includes/Features/CartNotices/Frontend.php:127
+#, php-format
+msgid "Cart Notice: %s"
+msgstr ""
+
+#: includes/Features/CartNotices/Frontend.php:131
+msgid "Shows the notice on the cart page"
+msgstr ""
+
+#: includes/Features/CartNotices/Frontend.php:266
+#: includes/Features/CheckoutNotices/Frontend.php:138
+msgid "Notices"
+msgstr ""
+
+#: includes/Features/CartNotices/Frontend.php:268
+msgid "Rules are optional; when several are set, all must match."
+msgstr ""
+
+#: includes/Features/CartNotices/Frontend.php:275
+#: includes/Features/CheckoutNotices/Frontend.php:145
+msgid "Add notice"
+msgstr ""
+
+#: includes/Features/CartNotices/Frontend.php:277
+msgid "Notice text (HTML allowed)"
+msgstr ""
+
+#: includes/Features/CartNotices/Frontend.php:278
+#: includes/Features/CheckoutNotices/Frontend.php:148
+msgid "Type"
+msgstr ""
+
+#: includes/Features/CartNotices/Frontend.php:278
+#: includes/Features/CheckoutNotices/Frontend.php:148
+#: includes/Features/SmartRules/Frontend.php:421
+msgid "Info (blue)"
+msgstr ""
+
+#: includes/Features/CartNotices/Frontend.php:278
+#: includes/Features/CheckoutNotices/Frontend.php:148
+#: includes/Features/SmartRules/Frontend.php:421
+msgid "Warning (amber)"
+msgstr ""
+
+#: includes/Features/CartNotices/Frontend.php:278
+#: includes/Features/CheckoutNotices/Frontend.php:148
+#: includes/Features/SmartRules/Frontend.php:421
+msgid "Success (green)"
+msgstr ""
+
+#: includes/Features/CartNotices/Frontend.php:279
+#: includes/Features/CheckoutNotices/Frontend.php:149
+msgid "Position"
+msgstr ""
+
+#: includes/Features/CartNotices/Frontend.php:279
+msgid "Top of the cart page"
+msgstr ""
+
+#: includes/Features/CartNotices/Frontend.php:279
+msgid "Above the cart items"
+msgstr ""
+
+#: includes/Features/CartNotices/Frontend.php:279
+msgid "Below the cart items"
+msgstr ""
+
+#: includes/Features/CartNotices/Frontend.php:280
+msgid "Rule: cart subtotal greater than"
+msgstr ""
+
+#: includes/Features/CartNotices/Frontend.php:280
+msgid "Leave empty for any amount."
+msgstr ""
+
+#: includes/Features/CartNotices/Frontend.php:281
+msgid "Rule: one of these products is in the cart"
+msgstr ""
+
+#: includes/Features/CartNotices/Frontend.php:282
+msgid "Rule: visitor has one of these roles"
+msgstr ""
+
+#: includes/Features/CartNotices/Frontend.php:282
+msgid "Any visitor"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:106
+msgid "Phone"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:108
+msgid "Email address"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:340
+msgid "optional"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:480
+msgid "this field when"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:481
+msgid "Show"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:482
+msgid "Hide"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:483
+msgid "all rules match"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:484
+msgid "any rule matches"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:485
+#: includes/Features/SmartRules/Frontend.php:411
+msgid "Add rule"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:486
+msgid "Add"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:487
+msgid "1 rule"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:488
+msgid "rules"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:489
+msgid "Remove rule"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:492
+msgid "greater than"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:494
+msgid "Condition"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:495
+msgid "Comparison"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:496
+msgid "Value"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:497
+msgid "Show or hide"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:498
+msgid "Which rules must match"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:499
+msgid "Product IDs, e.g. 18,20"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:501
+msgid "Shipping country"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:502
+msgid "Billing country"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:503
+msgid "Payment method"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:505
+msgid "Product in cart"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:553
+msgid "Your checkout page uses the Checkout block. There, billing and shipping share one set of address field settings (the Billing settings are used), placeholders are not shown, the email field cannot be changed, and conditions are not applied. Everything works in full on the classic checkout."
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:557
+msgid "Flexible Checkout Fields is also active. Wumate applies these settings after it: for the same field, the label, required setting and hiding set here win, and fields added in Flexible Checkout Fields are kept. To avoid confusion, edit each field in one plugin only."
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:564
+msgid "Billing fields"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:564
+msgid "Shipping fields"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:568
+msgid "Field"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:570
+msgid "Label"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:571
+msgid "Placeholder"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:572
+#: includes/Features/CheckoutFieldEditor/Frontend.php:605
+msgid "Required"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:573
+#: includes/Features/SmartRules/Frontend.php:415
+msgid "Conditions"
+msgstr ""
+
+#. translators: %s: checkout field name
+#: includes/Features/CheckoutFieldEditor/Frontend.php:596
+#, php-format
+msgid "Enabled: %s"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:603
+msgid "Default (required)"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:603
+msgid "Default (optional)"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:607
+msgid "Optional"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:608
+msgid "Always shown"
+msgstr ""
+
+#. translators: %s: checkout field name
+#: includes/Features/CheckoutFieldEditor/Frontend.php:610
+#, php-format
+msgid "Label: %s"
+msgstr ""
+
+#. translators: %s: checkout field name
+#: includes/Features/CheckoutFieldEditor/Frontend.php:612
+#, php-format
+msgid "Placeholder: %s"
+msgstr ""
+
+#. translators: %s: checkout field name
+#: includes/Features/CheckoutFieldEditor/Frontend.php:614
+#, php-format
+msgid "Required: %s"
+msgstr ""
+
+#: includes/Features/CheckoutFieldEditor/Frontend.php:619
+msgid "Drag rows to reorder. Leave label/placeholder empty to keep WooCommerce's text. Country, and the billing email, are always required by WooCommerce."
+msgstr ""
+
+#: includes/Features/CheckoutNotices/Frontend.php:147
+msgid "Notice (HTML allowed)"
+msgstr ""
+
+#: includes/Features/CheckoutNotices/Frontend.php:149
+msgid "Above the checkout form"
+msgstr ""
+
+#: includes/Features/CheckoutNotices/Frontend.php:149
+msgid "Below the checkout form"
+msgstr ""
+
+#: includes/Features/CountdownTimer/Frontend.php:197
+#: includes/Features/CountdownTimer/Frontend.php:238
+msgid "Days"
+msgstr ""
+
+#: includes/Features/CountdownTimer/Frontend.php:198
+#: includes/Features/CountdownTimer/Frontend.php:238
+msgid "Hrs"
+msgstr ""
+
+#: includes/Features/CountdownTimer/Frontend.php:199
+#: includes/Features/CountdownTimer/Frontend.php:238
+msgid "Mins"
+msgstr ""
+
+#: includes/Features/CountdownTimer/Frontend.php:200
+#: includes/Features/CountdownTimer/Frontend.php:238
+msgid "Secs"
+msgstr ""
+
+#: includes/Features/CountdownTimer/Frontend.php:201
+#: includes/Features/CountdownTimer/Frontend.php:234
+msgctxt "days, short"
+msgid "d"
+msgstr ""
+
+#: includes/Features/CountdownTimer/Frontend.php:214
+msgid "Hurry! Offer ends in"
+msgstr ""
+
+#: includes/Features/CrossSellPopup/Frontend.php:108
+#: includes/Features/CrossSellPopup/Frontend.php:263
+msgid "You may also like"
+msgstr ""
+
+#: includes/Features/CrossSellPopup/Frontend.php:268
+#: includes/Features/ExitIntent/Frontend.php:131
+msgid "Continue shopping"
+msgstr ""
+
+#: includes/Features/CrossSellPopup/Frontend.php:270
+msgid "View cart"
+msgstr ""
+
+#: includes/Features/CrossSellPopup/Frontend.php:271
+msgid "Don't show again"
+msgstr ""
+
+#. translators: {start} and {end} are dates.
+#: includes/Features/DeliveryEstimate/Frontend.php:171
+msgid "Estimated delivery: {start} – {end}"
+msgstr ""
+
+#: includes/Features/DeliveryInstructions/Frontend.php:127
+msgid "Delivery instructions"
+msgstr ""
+
+#: includes/Features/DeliveryInstructions/Frontend.php:152
+msgid "e.g. Leave the parcel at the back door"
+msgstr ""
+
+#: includes/Features/DeliveryInstructions/Frontend.php:189
+msgid "(optional)"
+msgstr ""
+
+#: includes/Features/DeliveryInstructions/Frontend.php:384
+msgid "Your checkout page uses the Checkout block. There, the field is a single-line text box in the order section: the Placeholder and Position settings apply only to the classic checkout. It is saved with the order in the same way."
+msgstr ""
+
+#: includes/Features/ExitIntent/Frontend.php:92
+msgid "Copied!"
+msgstr ""
+
+#: includes/Features/ExitIntent/Frontend.php:102
+msgid "Wait! Before you go…"
+msgstr ""
+
+#: includes/Features/ExitIntent/Frontend.php:122
+msgid "Use code at checkout:"
+msgstr ""
+
+#: includes/Features/ExitIntent/Frontend.php:125
+msgid "Copy"
+msgstr ""
+
+#: includes/Features/ExitIntent/Frontend.php:132
+msgid "No thanks"
+msgstr ""
+
+#: includes/Features/FirstOrderDiscount/Frontend.php:92
+msgid "First order discount"
+msgstr ""
+
+#. translators: 1: discount, 2: coupon code
+#: includes/Features/FirstOrderDiscount/Frontend.php:122
+#, php-format
+msgid "Applies %1$s off (coupon %2$s)"
+msgstr ""
+
+#: includes/Features/FirstOrderDiscount/Frontend.php:156
+msgid "This discount is only for your first order."
+msgstr ""
+
+#: includes/Features/FirstOrderDiscount/Frontend.php:248
+msgid "The first order discount is only for new customers, and this email address has ordered before. It has been removed — please check your order total and place the order again."
+msgstr ""
+
+#: includes/Features/FirstOrderDiscount/Frontend.php:310
+msgid "Welcome! {discount} off your first order has been applied."
+msgstr ""
+
+#. translators: %s: product name
+#: includes/Features/FreeGift/Frontend.php:132
+#, php-format
+msgid "Adds %s to the cart for free"
+msgstr ""
+
+#: includes/Features/FreeGift/Frontend.php:222
+#: includes/Features/FreeGift/Frontend.php:246
+msgid "Offer"
+msgstr ""
+
+#: includes/Features/FreeGift/Frontend.php:228
+msgid "Free"
+msgstr ""
+
+#: includes/Features/FreeGift/Frontend.php:269
+msgid "{product} has been added to your cart as a free gift!"
+msgstr ""
+
+#: includes/Features/FreeGift/Frontend.php:276
+msgid "Spend {remaining} more to get {product} free!"
+msgstr ""
+
+#: includes/Features/HoverEffects/Frontend.php:228
+msgid "View product"
+msgstr ""
+
+#: includes/Features/ProductBadges/Frontend.php:162
+#: includes/Features/ProductBadges/Frontend.php:165
+msgid "Sale!"
+msgstr ""
+
+#: includes/Features/ProductBadges/Frontend.php:178
+msgid "New"
+msgstr ""
+
+#: includes/Features/ProductBadges/Frontend.php:200
+msgid "Only {stock} left"
+msgstr ""
+
+#: includes/Features/ProductBadges/Frontend.php:562
+msgid "Wumate badge"
+msgstr ""
+
+#: includes/Features/ProductBadges/Frontend.php:563
+msgid "e.g. Best seller"
+msgstr ""
+
+#: includes/Features/ProductBadges/Frontend.php:565
+msgid "Custom badge text shown on this product in shop loops. Leave empty for none."
+msgstr ""
+
+#: includes/Features/ProductFAQ/Frontend.php:186
+#: includes/Features/ProductFAQ/Frontend.php:275
+msgid "FAQ"
+msgstr ""
+
+#: includes/Features/ProductFAQ/Frontend.php:292
+msgid "FAQ for this product"
+msgstr ""
+
+#: includes/Features/ProductFAQ/Frontend.php:295
+msgid "Global FAQs (Wumate settings)"
+msgstr ""
+
+#: includes/Features/ProductFAQ/Frontend.php:296
+msgid "Global FAQs + this product's FAQs"
+msgstr ""
+
+#: includes/Features/ProductFAQ/Frontend.php:297
+msgid "Only this product's FAQs"
+msgstr ""
+
+#: includes/Features/ProductFAQ/Frontend.php:298
+msgid "No FAQ"
+msgstr ""
+
+#: includes/Features/ProductFAQ/Frontend.php:302
+msgid "This product's FAQs"
+msgstr ""
+
+#: includes/Features/ProductFAQ/Frontend.php:338
+msgid "Add question"
+msgstr ""
+
+#: includes/Features/ProductFAQ/Frontend.php:340
+msgid "Question"
+msgstr ""
+
+#: includes/Features/ProductFAQ/Frontend.php:341
+msgid "Answer"
+msgstr ""
+
+#: includes/Features/ProductFAQ/Frontend.php:404
+msgid "Global FAQs"
+msgstr ""
+
+#: includes/Features/ProductFAQ/Frontend.php:406
+msgid "Shown on every product unless a product chooses otherwise. Drag to reorder."
+msgstr ""
+
+#: includes/Features/ProductTabs/Frontend.php:200
+msgid "Add tab"
+msgstr ""
+
+#: includes/Features/ProductTabs/Frontend.php:202
+msgid "Tab label"
+msgstr ""
+
+#: includes/Features/ProductTabs/Frontend.php:203
+msgid "Content"
+msgstr ""
+
+#: includes/Features/ProductTabs/Frontend.php:204
+msgid "Priority (order)"
+msgstr ""
+
+#: includes/Features/ProductTabs/Frontend.php:214
+msgid "Custom Tabs"
+msgstr ""
+
+#: includes/Features/ProductTabs/Frontend.php:231
+msgid "Custom tabs for this product"
+msgstr ""
+
+#: includes/Features/ProductTabs/Frontend.php:234
+msgid "Global tabs (Wumate settings)"
+msgstr ""
+
+#: includes/Features/ProductTabs/Frontend.php:235
+msgid "Global tabs + this product's tabs"
+msgstr ""
+
+#: includes/Features/ProductTabs/Frontend.php:236
+msgid "Only this product's tabs"
+msgstr ""
+
+#: includes/Features/ProductTabs/Frontend.php:237
+msgid "No custom tabs"
+msgstr ""
+
+#: includes/Features/ProductTabs/Frontend.php:241
+msgid "This product's tabs"
+msgstr ""
+
+#: includes/Features/ProductTabs/Frontend.php:302
+msgid "Tabs"
+msgstr ""
+
+#: includes/Features/ProductTabs/Frontend.php:304
+msgid "Drag to reorder in this list; on the product page tabs are ordered by Priority (WooCommerce: Description 10, Additional information 20, Reviews 30). Content supports shortcodes."
+msgstr ""
+
+#: includes/Features/RecentlyViewed/Frontend.php:72
+msgid "Previous products"
+msgstr ""
+
+#: includes/Features/RecentlyViewed/Frontend.php:73
+msgid "Next products"
+msgstr ""
+
+#: includes/Features/RecentlyViewed/Frontend.php:132
+msgid "Recently Viewed Products"
+msgstr ""
+
+#: includes/Features/ShippingProgressBar/Frontend.php:161
+msgid "You've got free shipping!"
+msgstr ""
+
+#: includes/Features/ShippingProgressBar/Frontend.php:164
+msgid "Spend {amount} more to get free shipping!"
+msgstr ""
+
+#: includes/Features/ShippingProgressBar/Frontend.php:184
+msgid "Progress towards free shipping"
+msgstr ""
+
+#: includes/Features/ShopFilters/Frontend.php:145
+msgid "Search products"
+msgstr ""
+
+#: includes/Features/ShopFilters/Frontend.php:146
+msgid "Search products..."
+msgstr ""
+
+#: includes/Features/ShopFilters/Frontend.php:147
+msgid "Search"
+msgstr ""
+
+#: includes/Features/ShopLoop/Frontend.php:228
+msgid "SKU: "
+msgstr ""
+
+#: includes/Features/ShopLoop/Frontend.php:244
+msgid "In stock"
+msgstr ""
+
+#: includes/Features/ShopLoop/Frontend.php:244
+msgid "Out of stock"
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:172
+msgid "How to Measure"
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:208
+msgid "Size Guide"
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:317
+msgid "Size chart"
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:320
+msgid "Global chart (Wumate settings)"
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:321
+msgid "This product's own chart"
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:322
+msgid "No size chart"
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:325
+msgid "Shown as a \"Size Guide\" link near the add to cart button that opens the table in a popup."
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:333
+msgid "No global size chart has been set up yet, so nothing is shown for this product."
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:335
+msgid "This product shows the global size chart:"
+msgstr ""
+
+#. translators: %s: category names
+#: includes/Features/SizeChart/Frontend.php:348
+#, php-format
+msgid "The global chart only applies to these categories: %s. This product is not in them, so no size chart is shown."
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:356
+msgid "Edit the global chart (Wumate → Single Product → Size Chart)"
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:362
+msgid "This product's chart"
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:363
+#: includes/Features/SizeChart/Frontend.php:553
+msgid "The first column is the row label (e.g. size). Empty rows are dropped when saving."
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:369
+msgid "Start from the global chart"
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:377
+msgid "No size chart is shown for this product."
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:386
+msgid "How to measure"
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:389
+msgid "Show the guide (Wumate settings)"
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:390
+msgid "Hide it for this product"
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:393
+msgid "The \"How to measure\" image and measurement points shown with the size table."
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:535
+#: includes/Features/SizeChart/Frontend.php:541
+msgid "Global Chart Applies To"
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:540
+msgid "All products"
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:548
+msgid "Leave empty for all products. Sub-categories are included."
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:550
+msgid "Global Size Table"
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:560
+msgid "How to Measure: Measurements"
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:562
+msgid "Optional. Shown with the size table of every product (a product can hide it). Leave the image and measurements empty to show only the table. Drag to reorder."
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:568
+msgid "Add measurement"
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:570
+msgid "Name"
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:570
+msgid "e.g. Chest width"
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:571
+msgid "How to measure it"
+msgstr ""
+
+#: includes/Features/SizeChart/Frontend.php:571
+msgid "e.g. Measure around the fullest part of your chest, keeping the tape level."
+msgstr ""
+
+#. translators: %s: rule name
+#: includes/Features/SmartRules/Frontend.php:145
+#, php-format
+msgid "Smart Rule: %s"
+msgstr ""
+
+#. translators: %s: badge text
+#: includes/Features/SmartRules/Frontend.php:152
+#, php-format
+msgid "Shows the badge \"%s\""
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:154
+msgid "Shows an urgency message on the product page"
+msgstr ""
+
+#. translators: %s: discount
+#: includes/Features/SmartRules/Frontend.php:157
+#, php-format
+msgid "Takes %s off the cart"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:159
+msgid "Opens a popup"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:161
+msgid "Shows a notice"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:311
+msgid "Got it"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:313
+msgid "Message"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:398
+msgid "Product, category and stock conditions mean the product shown for badges and urgency messages, and any item in the cart (lowest stock) for notices and discounts."
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:413
+msgid "Rule name"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:413
+msgid "For you; discounts also use it as the line name in the cart totals."
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:414
+msgid "IF"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:414
+msgid "All conditions match"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:414
+msgid "Any condition matches"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:415
+msgid "No conditions = always."
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:416
+msgid "THEN"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:416
+msgid "Show a badge on product cards"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:416
+msgid "Show an urgency message on the product page"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:416
+msgid "Show a notice on the cart / checkout"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:416
+msgid "Apply a discount to the cart"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:416
+msgid "Open a popup"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:417
+msgid "Badge text"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:417
+msgid "Needs the Product Badges module. Shown with the other badges on product cards (shop, categories, related products)."
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:418
+msgid "Badge color (hex)"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:419
+msgid "Popup headline"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:420
+msgid "Message (HTML allowed)"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:420
+msgid "Urgency messages: {stock} = items left."
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:421
+msgid "Notice style"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:422
+msgid "Show on"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:422
+msgid "Cart page"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:422
+msgid "Checkout page"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:422
+msgid "Cart and checkout"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:423
+msgid "Message color (hex)"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:424
+msgid "Discount type"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:424
+msgid "Percentage of the cart subtotal"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:424
+msgid "Fixed amount"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:425
+msgid "Discount value"
+msgstr ""
+
+#: includes/Features/SmartRules/Frontend.php:425
+msgid "e.g. 10 = 10% or 10 off."
+msgstr ""
+
+#: includes/Features/StickyAddToCart/Frontend.php:224
+msgid "Select options"
+msgstr ""
+
+#: includes/Features/StickyAddToCart/Frontend.php:234
+msgid "Quick add to cart"
+msgstr ""
+
+#: includes/Features/StockUrgency/Frontend.php:95
+msgid "Shows the \"only X left\" message"
+msgstr ""
+
+#: includes/Features/StockUrgency/Frontend.php:102
+msgid "Only {stock} left in stock!"
+msgstr ""
+
+#: includes/Features/StockUrgency/Frontend.php:178
+msgid "{count} people are viewing this right now"
+msgstr ""
+
+#: includes/Features/TermsLabel/Frontend.php:117
+msgid "Label (HTML)"
+msgstr ""
+
+#: includes/Features/TermsLabel/Frontend.php:125
+msgid "Links are allowed. [terms] and [privacy_policy] become links to those pages."
+msgstr ""
+
+#: includes/Features/TrustBadges/Frontend.php:86
+msgid "Secure Checkout"
+msgstr ""
+
+#: includes/Features/TrustBadges/Frontend.php:90
+msgid "Free Returns"
+msgstr ""
+
+#: includes/Features/TrustBadges/Frontend.php:94
+msgid "Money-Back Guarantee"
+msgstr ""
+
+#: includes/Features/TrustBadges/Frontend.php:98
+msgid "Fast Shipping"
+msgstr ""
+
+#: includes/Features/TrustBadges/Frontend.php:320
+msgid "Badges"
+msgstr ""
+
+#: includes/Features/TrustBadges/Frontend.php:329
+msgid "Tick the badges to show and drag to reorder. Labels can be edited."
+msgstr ""
+
+#: includes/Features/TrustBadges/Frontend.php:336
+msgid "Add custom badge"
+msgstr ""
+
+#: includes/Features/TrustBadges/Frontend.php:362
+msgid "Drag to reorder"
+msgstr ""
+
+#: includes/Features/TrustBadges/Frontend.php:363
+msgid "Show this badge"
+msgstr ""
+
+#: includes/Features/TrustBadges/Frontend.php:368
+#: includes/Features/TrustBadges/Frontend.php:369
+msgid "Badge label"
+msgstr ""
+
+#: includes/Features/TrustBadges/Frontend.php:372
+msgid "Icon"
+msgstr ""
+
+#: includes/Features/TrustBadges/Frontend.php:373
+msgid "Remove badge"
+msgstr ""

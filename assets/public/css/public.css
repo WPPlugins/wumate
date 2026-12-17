@@ -1,0 +1,72 @@
+/**
+ * All of the CSS for your public-facing functionality.
+ */
+
+span.wumate-meta-stock {
+    display: block !important;
+}
+/* Loop meta: one item per line in every theme (block themes have no default). */
+.wumate-loop-meta > span {
+    display: block;
+}
+.product_meta.wumate-single-meta .posted_in {
+	display: block;
+}
+
+/* Divi Compat */
+div:not(.et_pb_module) ul.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 60px;
+}
+div:not(.et_pb_module) ul.products::before, 
+div:not(.et_pb_module) ul.products::after {
+    display: none;
+}
+div:not(.et_pb_module) ul.products.columns-1 {
+    grid-template-columns: repeat(1, 1fr);
+}
+div:not(.et_pb_module) ul.products.columns-2 {
+    grid-template-columns: repeat(2, 1fr);
+}
+div:not(.et_pb_module) ul.products.columns-3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+div:not(.et_pb_module) ul.products.columns-4 {
+    grid-template-columns: repeat(4, 1fr);
+}
+div:not(.et_pb_module) ul.products.columns-5 {
+    grid-template-columns: repeat(5, 1fr);
+}
+div:not(.et_pb_module) ul.products.columns-6 {
+    grid-template-columns: repeat(6, 1fr);
+}
+.woocommerce div:not(.et_pb_module) ul.products li.product {
+    width: 100% !important;
+    /* Flex-column themes (Customify: flex 1 1 33%, max-width 33%) would
+     * otherwise shrink each card to a third of its grid cell. */
+    max-width: none !important;
+    flex: none;
+    margin: 0 !important;
+    float: none;
+}
+
+
+@media only screen and (max-width: 980px) {
+	div:not(.et_pb_module) ul.products {
+	    grid-template-columns: repeat(3, 1fr) !important;
+	}
+}
+
+@media only screen and (max-width: 767px) {
+	div:not(.et_pb_module) ul.products {
+	    grid-template-columns: repeat(2, 1fr) !important;
+	}
+}
+
+@media only screen and (max-width: 540px) {
+	div:not(.et_pb_module) ul.products {
+	    grid-template-columns: repeat(1, 1fr) !important;
+	}
+}

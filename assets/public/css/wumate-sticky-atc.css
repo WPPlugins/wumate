@@ -1,0 +1,120 @@
+/* Wumate — Sticky Add To Cart Bar */
+.wumate-sticky-atc {
+	position: fixed;
+	left: 0;
+	right: 0;
+	z-index: 9990;
+	background: var(--wumate-sticky-atc-bg, #8932a4);
+	color: var(--wumate-sticky-atc-text-color, #fff);
+	box-shadow: 0 0 18px rgba(0, 0, 0, .12);
+	opacity: 0;
+	visibility: hidden;
+	transition: transform .3s ease, opacity .3s ease, visibility 0s linear .3s;
+}
+
+.wumate-sticky-atc--bottom { bottom: 0; transform: translateY(100%); }
+.wumate-sticky-atc--top    { top: 0;    transform: translateY(-100%); }
+
+body.admin-bar .wumate-sticky-atc--top { top: 32px; }
+@media (max-width: 782px) {
+	body.admin-bar .wumate-sticky-atc--top { top: 46px; }
+}
+
+.wumate-sticky-atc.is-visible {
+	transform: translateY(0);
+	opacity: 1;
+	visibility: visible;
+	transition: transform .3s ease, opacity .3s ease, visibility 0s;
+}
+
+.wumate-sticky-atc__inner {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 10px 16px;
+	box-sizing: border-box;
+}
+
+.wumate-sticky-atc__thumb img {
+	display: block;
+	width: 48px;
+	height: 48px;
+	object-fit: cover;
+	border-radius: 4px;
+	margin: 0;
+}
+
+.wumate-sticky-atc__info {
+	display: flex;
+	flex-direction: column;
+	flex: 1 1 auto;
+	min-width: 0;
+	line-height: 1.3;
+}
+
+.wumate-sticky-atc__name {
+	font-weight: 600;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.wumate-sticky-atc__name,
+.wumate-sticky-atc__price,
+.wumate-sticky-atc__price * {
+	color: inherit !important;
+}
+
+.wumate-sticky-atc__price {
+	font-size: .95em;
+}
+
+.wumate-sticky-atc__price del {
+	opacity: .8;
+}
+
+.wumate-sticky-atc__price ins {
+	text-decoration: none;
+	background: none;
+}
+
+.wumate-sticky-atc .wumate-sticky-atc__button.button {
+	flex: 0 1 auto;
+	min-width: 0;
+	max-width: 60%;
+	margin: 0;
+	padding: .7em 1.4em;
+	border: 0;
+	border-radius: 4px;
+	background: var(--wumate-sticky-atc-button-bg, #d6336c);
+	color: var(--wumate-sticky-atc-button-color, #fff);
+	font-size: 15px;
+	font-weight: 600;
+	line-height: 1.2;
+	text-transform: none;
+	white-space: nowrap;
+	cursor: pointer;
+	box-shadow: none;
+}
+
+.wumate-sticky-atc .wumate-sticky-atc__button.button:hover,
+.wumate-sticky-atc .wumate-sticky-atc__button.button:focus-visible {
+	background: var(--wumate-sticky-atc-button-bg, #d6336c);
+	color: var(--wumate-sticky-atc-button-color, #fff);
+	filter: brightness(.92);
+}
+
+@media (max-width: 600px) {
+	.wumate-sticky-atc__thumb { display: none; }
+	.wumate-sticky-atc__name  { font-size: .9em; }
+	/* Long labels (e.g. an external product's "Buy on …" text) wrap
+	   instead of pushing the bar past the screen edge. */
+	.wumate-sticky-atc .wumate-sticky-atc__button.button { white-space: normal; text-align: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.wumate-sticky-atc,
+	.wumate-sticky-atc.is-visible { transition: none; }
+}

@@ -1,0 +1,19 @@
+/* Filter blocks */
+.wumate-filter__block { border:1px solid #eee; margin:0 0 12px; }
+.wumate-filter__heading { padding:10px 12px; background:#fafafa; }
+.wumate-filter__toggle { background:none; border:0; font-weight:600; cursor:pointer; }
+.wumate-filter__block.is-collapsed .wumate-filter__list,
+.wumate-filter__block.is-collapsed .wumate-filter__select { display:none; }
+.wumate-filter__list { list-style:none; margin:0; padding:8px 12px; display:grid; grid-template-columns:1fr 1fr; gap:6px 10px; }
+.wumate-filter__list a { text-decoration:none; padding:4px 6px; border:1px solid #e6e6e6; border-radius:4px; display:block; }
+.wumate-filter__list a.is-active { border-color:#2271b1; box-shadow:0 0 0 1px #2271b1 inset; }
+.wumate-filter__select { width:100%; padding:8px; }
+
+/* Loading state for AJAX */
+.wumate-loading { opacity:.6; pointer-events:none; }
+
+/* Masonry layout (graceful, no JS) */
+.products.wumate-masonry { column-count: 3; column-gap: 20px; }
+@media (max-width: 1024px) { .products.wumate-masonry { column-count: 2; } }
+@media (max-width: 640px) { .products.wumate-masonry { column-count: 1; } }
+.products.wumate-masonry li.product { break-inside: avoid; margin: 0 0 20px; }

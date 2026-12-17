@@ -1,0 +1,610 @@
+/* Wumate admin builders: repeater lists and table builder. */
+.wumate-repeater__items {
+	max-width: 760px;
+	margin: 0 0 10px;
+}
+
+.wumate-repeater__item {
+	margin: 0 0 8px;
+	background: #F1F5F9;
+	border-radius: 4px;
+}
+
+.wumate-repeater__item.ui-sortable-helper {
+	box-shadow: 0 4px 12px rgba(0, 0, 0, .12);
+}
+
+.wumate-repeater__head {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 8px 10px;
+}
+
+.wumate-repeater__handle {
+	cursor: move;
+	color: #6b7280;
+}
+
+.wumate-repeater__title {
+	flex: 1 1 auto;
+	min-width: 0;
+	overflow: hidden;
+	font-weight: 600;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+}
+
+.wumate-repeater__toggle.button-link {
+	color: var(--wumate-primary, #8932a4);
+}
+
+.wumate-repeater__remove.button-link {
+	color: #b32d2e;
+}
+
+.wumate-repeater__body {
+	padding: 4px 12px 12px;
+	border-top: 1px solid #e2e8f0;
+}
+
+.wumate-repeater__field {
+	margin: 10px 0 0;
+}
+
+.wumate-repeater__field > label {
+	display: block;
+	margin: 0 0 4px;
+	font-weight: 500;
+}
+
+.wumate-repeater__field--checkbox > label {
+	font-weight: 400;
+}
+
+.wumate-repeater__field .regular-text,
+.wumate-repeater__field textarea {
+	width: 100%;
+	max-width: 100%;
+}
+
+.wumate-repeater__field .wp-editor-wrap {
+	background: #fff;
+}
+
+.wumate-repeater__add .dashicons,
+.wumate-repeater__remove .dashicons {
+	vertical-align: middle;
+	margin-top: -2px;
+}
+
+/* Table builder (size chart) */
+.wumate-table-builder {
+	max-width: 760px;
+}
+
+.wumate-table-builder__grid {
+	border: 1px solid #e2e8f0;
+	border-radius: 10px;
+	background: #fff;
+	overflow: hidden;
+}
+
+.wumate-table-builder__scroll {
+	max-width: 100%;
+	overflow-x: auto;
+}
+
+.wumate-table-builder .wumate-table-builder__table {
+	width: 100%;
+	margin: 0;
+	border: 0;
+	border-collapse: collapse;
+	background: #fff;
+}
+
+.wumate-table-builder .wumate-table-builder__table th,
+.wumate-table-builder .wumate-table-builder__table td {
+	padding: 8px 6px;
+	border: 0;
+	border-bottom: 1px solid #eef2f6;
+	vertical-align: middle;
+	text-align: start;
+}
+
+.wumate-table-builder .wumate-table-builder__table th:first-child,
+.wumate-table-builder .wumate-table-builder__table td:first-child {
+	padding-inline-start: 12px;
+}
+
+.wumate-table-builder .wumate-table-builder__table thead th {
+	position: relative;
+	padding-inline-end: 30px;
+	background: #f8fafc;
+	border-bottom-color: #e2e8f0;
+	white-space: nowrap;
+}
+
+.wumate-table-builder .wumate-table-builder__table tbody tr:hover td {
+	background: #fbfcfe;
+}
+
+/* Inputs: same look on the settings page and the product screen. */
+.wumate-table-builder .wumate-table-builder__table input[type="text"] {
+	float: none;
+	box-sizing: border-box;
+	width: 100%;
+	min-width: 84px;
+	height: 34px;
+	min-height: 34px;
+	margin: 0;
+	padding: 0 10px;
+	border: 1px solid #d5dbe3;
+	border-radius: 6px;
+	background: #fff;
+	box-shadow: none;
+	color: #1f2937;
+	font-size: 13px;
+	line-height: 32px;
+}
+
+.wumate-table-builder .wumate-table-builder__table input[type="text"]:focus {
+	border-color: var(--wumate-primary, #8932a4);
+	box-shadow: 0 0 0 1px var(--wumate-primary, #8932a4);
+	outline: 0;
+}
+
+.wumate-table-builder .wumate-table-builder__table thead input[type="text"] {
+	border-color: transparent;
+	background: transparent;
+	font-weight: 600;
+	text-transform: none;
+}
+
+.wumate-table-builder .wumate-table-builder__table thead input[type="text"]:hover {
+	border-color: #d5dbe3;
+	background: #fff;
+}
+
+.wumate-table-builder .wumate-table-builder__table td.is-label input[type="text"] {
+	font-weight: 600;
+}
+
+/* Icon buttons */
+.wumate-table-builder .wumate-tb-remove-col,
+.wumate-table-builder .wumate-tb-remove-row {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 26px;
+	height: 26px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: 6px;
+	background: transparent;
+	box-shadow: none;
+	color: #94a3b8;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.wumate-table-builder .wumate-tb-remove-col {
+	position: absolute;
+	top: 50%;
+	right: 4px;
+	transform: translateY(-50%);
+}
+
+.wumate-table-builder .wumate-tb-remove-col .dashicons,
+.wumate-table-builder .wumate-tb-remove-row .dashicons {
+	width: 18px;
+	height: 18px;
+	font-size: 18px;
+	line-height: 18px;
+}
+
+.wumate-table-builder .wumate-tb-remove-col:hover,
+.wumate-table-builder .wumate-tb-remove-col:focus,
+.wumate-table-builder .wumate-tb-remove-row:hover,
+.wumate-table-builder .wumate-tb-remove-row:focus {
+	background: #fef2f2;
+	color: #b32d2e;
+	box-shadow: none;
+}
+
+.wumate-table-builder .wumate-tb-remove-col:focus-visible,
+.wumate-table-builder .wumate-tb-remove-row:focus-visible {
+	outline: 2px solid #b32d2e;
+	outline-offset: 1px;
+}
+
+.wumate-table-builder .wumate-table-builder__table .wumate-table-builder__ctl {
+	width: 40px;
+	padding-inline: 4px 10px;
+	text-align: center;
+}
+
+/* Footer */
+.wumate-table-builder__actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+	padding: 10px 12px;
+	background: #f8fafc;
+}
+
+.wumate-table-builder__actions .button {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	margin: 0;
+}
+
+.wumate-table-builder__actions .button .dashicons {
+	width: 16px;
+	height: 16px;
+	font-size: 16px;
+	line-height: 16px;
+}
+
+.wumate-table-builder__count {
+	margin-inline-start: auto;
+	color: #64748b;
+	font-size: 12px;
+}
+
+/* Product panel: size chart */
+#woocommerce-product-data .wumate-size-chart-panel .wumate-size-chart-panel__section {
+	margin: 0;
+	padding: 4px 12px 16px;
+}
+
+#woocommerce-product-data .wumate-size-chart-panel__section h4 {
+	margin: 4px 0 4px;
+	font-size: 13px;
+}
+
+#woocommerce-product-data .wumate-size-chart-panel__section > p {
+	margin: 0 0 10px;
+	padding: 0;
+	color: #50575e;
+}
+
+.wumate-size-chart-panel__info {
+	max-width: 760px;
+	padding: 12px 14px;
+	border: 1px solid #e2e8f0;
+	border-inline-start: 4px solid var(--wumate-primary, #8932a4);
+	border-radius: 8px;
+	background: #fcfaff;
+}
+
+.wumate-size-chart-panel__info.is-off {
+	border-inline-start-color: #94a3b8;
+	background: #f8fafc;
+}
+
+#woocommerce-product-data .wumate-size-chart-panel__info p {
+	margin: 0 0 8px;
+	padding: 0;
+}
+
+#woocommerce-product-data .wumate-size-chart-panel__info p:last-child {
+	margin-bottom: 0;
+}
+
+.wumate-size-chart-panel__preview {
+	max-width: 100%;
+	overflow-x: auto;
+	margin: 10px 0;
+}
+
+.wumate-size-chart-panel__preview table {
+	border-collapse: collapse;
+	background: #fff;
+	font-size: 12px;
+}
+
+.wumate-size-chart-panel__preview th,
+.wumate-size-chart-panel__preview td {
+	padding: 6px 12px;
+	border: 1px solid #e2e8f0;
+	text-align: start;
+}
+
+.wumate-size-chart-panel__preview thead th {
+	background: #f1f5f9;
+}
+
+.wumate-size-chart-panel__preview tbody th {
+	font-weight: 600;
+}
+
+.wumate-size-chart-panel__load {
+	margin: 0 0 10px !important;
+}
+
+/* Product edit screen panels */
+#woocommerce-product-data .wumate-product-panel {
+	padding: 0 12px 12px;
+}
+
+#woocommerce-product-data .wumate-product-panel .wumate-repeater__field > label,
+#woocommerce-product-data .wumate-product-panel .wumate-repeater__field--checkbox > label {
+	float: none;
+	width: auto;
+	margin: 0 0 4px;
+}
+
+#woocommerce_product_data .wumate_faq_options a::before,
+#woocommerce-product-data ul.wc-tabs li.wumate_faq_options a::before {
+	content: "\f223";
+}
+
+#woocommerce-product-data ul.wc-tabs li.wumate_size_chart_options a::before {
+	content: "\f163";
+}
+
+#woocommerce-product-data ul.wc-tabs li.wumate_tabs_options a::before {
+	content: "\f180";
+}
+
+/* Checkout Field Editor */
+.wumate-cfe__title {
+	margin: 1.5em 0 .5em;
+}
+
+.wumate-cfe__table {
+	max-width: 1100px;
+}
+
+.wumate-cfe__table td,
+.wumate-cfe__table th {
+	vertical-align: middle;
+}
+
+.wumate-cfe__table input[type="text"] {
+	width: 100%;
+	min-width: 120px;
+}
+
+.wumate-cfe__handle-col,
+.wumate-cfe__handle {
+	width: 24px;
+}
+
+.wumate-cfe__handle {
+	cursor: move;
+	color: #6b7280;
+}
+
+.wumate-cfe__table tr.ui-sortable-helper {
+	display: table;
+	background: #fff;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, .12);
+}
+
+.wumate-cfe__cond-toggle.button-link {
+	min-width: 28px;
+	color: var(--wumate-primary, #8932a4);
+	font-weight: 600;
+}
+
+.wumate-cfe__cond-row > td {
+	background: #faf5fc !important;
+}
+
+.wumate-cfe__cond-head {
+	margin: 0 0 8px;
+}
+
+.wumate-cfe__rule {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+	margin: 0 0 6px;
+}
+
+.wumate-cfe__rule select,
+.wumate-cfe__rule input {
+	max-width: 260px;
+}
+
+.wumate-cfe__rule-remove.button-link {
+	color: #b32d2e;
+}
+
+/* Image field (settings) */
+.wumate-image-field {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px;
+}
+
+.wumate-image-field__preview:empty {
+	display: none;
+}
+
+.wumate-image-field__preview img {
+	display: block;
+	width: 64px;
+	height: 64px;
+	object-fit: cover;
+	border: 1px solid #e2e8f0;
+	border-radius: 8px;
+}
+
+.wumate-image-field__remove {
+	color: #b32d2e;
+}
+
+/* Condition builder (Smart Rules) ---------------------------------------- */
+.wumate-repeater__label {
+	display: block;
+	margin: 0 0 4px;
+	font-weight: 500;
+}
+
+.wumate-conds {
+	padding: 10px;
+	border: 1px dashed #c3c4c7;
+	border-radius: 6px;
+	background: #fbfbfc;
+}
+
+.wumate-conds__empty {
+	margin: 0 0 8px;
+	color: #646970;
+	font-style: italic;
+}
+
+.wumate-cond {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+	margin: 0 0 8px;
+	padding: 8px;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	background: #fff;
+}
+
+.wumate-cond select.wumate-cond__type,
+.wumate-cond select.wumate-cond__op {
+	min-width: 140px;
+}
+
+.wumate-cond__value {
+	display: inline-flex;
+	flex: 1 1 260px;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+	min-width: 0;
+}
+
+.wumate-cond__value .select2-container,
+.wumate-cond__value .wumate-cond__multi {
+	flex: 1 1 240px;
+	min-width: 200px !important;
+}
+
+.wumate-cond__range-label {
+	color: #646970;
+}
+
+.wumate-cond__remove {
+	margin-left: auto !important;
+	color: #b32d2e !important;
+}
+
+.wumate-conds__add .dashicons {
+	vertical-align: middle;
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+}
+
+/* Import / Export tab ----------------------------------------------------- */
+.wumate-tools {
+	display: grid;
+	gap: 16px;
+	max-width: 760px;
+	padding: 8px 0;
+}
+
+.wumate-tools__card {
+	padding: 16px 20px;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #fff;
+}
+
+.wumate-tools__card h3 {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	margin: 0 0 6px;
+	font-size: 15px;
+}
+
+.wumate-tools__card h3 .dashicons {
+	color: var(--wumate-primary, #8932a4);
+}
+
+.wumate-tools__card p {
+	margin: 6px 0;
+}
+
+.wumate-tools__card--danger h3 .dashicons {
+	color: #b32d2e;
+}
+
+.wumate-tools__card--danger .wumate-reset-btn {
+	border-color: #b32d2e;
+	color: #b32d2e;
+}
+
+.wumate-tools__file {
+	margin-right: 8px;
+}
+
+.wumate-tools__status {
+	padding: 6px 10px;
+	border-left: 4px solid #00a32a;
+	background: #f0f6f1;
+}
+
+.wumate-tools__status.is-error {
+	border-left-color: #d63638;
+	background: #fcf0f1;
+}
+
+.wumate-tools__meta {
+	margin: 0;
+	color: #646970;
+}
+
+.wumate-import-file {
+	font-weight: 600;
+	word-break: break-all;
+}
+
+/* Recommended settings ---------------------------------------------------- */
+.wumate-recommended {
+	margin: 10px 0;
+}
+
+.wumate-recommended th,
+.wumate-recommended td {
+	vertical-align: top;
+}
+
+.wumate-recommended__state {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.wumate-recommended__state.is-on {
+	background: #e6f6ea;
+	color: #00731f;
+}
+
+.wumate-recommended__state.is-off {
+	background: #fdf0f4;
+	color: var(--wumate-primary, #8932a4);
+}
+
+.wumate-tools__card h3 .dashicons-star-filled {
+	color: #fbac3e;
+}

@@ -1,0 +1,119 @@
+/* Wumate — Product Image Hover Effects (CSS; wumate-hover.js adds .is-hover on card hover).
+ *
+ * .wumate-hover is a one-cell grid holding the theme's <img> and a layer
+ * <img> that copies its class/style/size, so the theme's own CSS gives both
+ * the same box. The layer fades in on hover. Layers are selected by
+ * [data-wumate-layer], which themes don't rewrite (Blocksy rewrites classes). */
+.wumate-hover {
+	display: grid;
+	justify-items: center;
+	align-items: start;
+	position: relative;
+	margin: 0;
+	padding: 0;
+	line-height: 0;
+	/* Fill a fixed-height image box (themes whose card image is
+	 * height:100% + object-fit:cover); with an auto-height box this is auto. */
+	height: 100%;
+	grid-template-rows: minmax(0, 1fr);
+}
+
+.wumate-hover > * {
+	grid-area: 1 / 1;
+}
+
+.wumate-hover > img[data-wumate-layer] {
+	position: relative;
+	z-index: 1;
+	object-fit: cover;
+	opacity: 0 !important;
+	pointer-events: none;
+	transition: opacity .35s ease, transform .6s ease, clip-path .6s ease !important;
+}
+
+/* Zoom: scale 1.08 and clip back to the original box
+ * (inset = (1 - 1/1.08) / 2 = 3.7037%), so nothing spills over margins. */
+.wumate-hover--zoom > img[data-wumate-layer] {
+	clip-path: inset(0);
+}
+
+/* Overlay: transparent same-size image tinted with the overlay color. */
+.wumate-hover > img[data-wumate-layer="shade"] {
+	background-color: var(--wumate-hover-overlay, #8932a4) !important;
+	object-fit: fill;
+}
+
+.wumate-hover__text {
+	position: relative;
+	z-index: 2;
+	align-self: center;
+	justify-self: center;
+	max-width: 90%;
+	color: var(--wumate-hover-overlay-text, #fff);
+	font-size: 15px;
+	font-weight: 600;
+	line-height: 1.3;
+	letter-spacing: .02em;
+	text-align: center;
+	opacity: 0;
+	transform: translateY(6px);
+	pointer-events: none;
+	transition: opacity .35s ease, transform .35s ease;
+}
+
+/* Hover-capable devices only. .is-hover is set by wumate-hover.js while the
+ * pointer is anywhere on the product card (any card markup). */
+@media (hover: hover) {
+	li.product:hover .wumate-hover > img[data-wumate-layer],
+	.wc-block-product:hover .wumate-hover > img[data-wumate-layer],
+	.wumate-hover:hover > img[data-wumate-layer],
+	.wumate-hover.is-hover > img[data-wumate-layer] {
+		opacity: 1 !important;
+	}
+
+	li.product:hover .wumate-hover > img[data-wumate-layer="shade"],
+	.wc-block-product:hover .wumate-hover > img[data-wumate-layer="shade"],
+	.wumate-hover:hover > img[data-wumate-layer="shade"],
+	.wumate-hover.is-hover > img[data-wumate-layer="shade"] {
+		opacity: var(--wumate-hover-overlay-opacity, .6) !important;
+	}
+
+	li.product:hover .wumate-hover--zoom > img[data-wumate-layer],
+	.wc-block-product:hover .wumate-hover--zoom > img[data-wumate-layer],
+	.wumate-hover--zoom:hover > img[data-wumate-layer],
+	.wumate-hover--zoom.is-hover > img[data-wumate-layer] {
+		transform: scale(1.08);
+		clip-path: inset(3.7037%);
+	}
+
+	li.product:hover .wumate-hover__text,
+	.wc-block-product:hover .wumate-hover__text,
+	.wumate-hover:hover .wumate-hover__text,
+	.wumate-hover.is-hover .wumate-hover__text {
+		opacity: 1;
+		transform: none;
+	}
+}
+
+/* Keyboard focus on the product link. */
+a:focus-visible .wumate-hover > img[data-wumate-layer] {
+	opacity: 1 !important;
+}
+
+a:focus-visible .wumate-hover > img[data-wumate-layer="shade"] {
+	opacity: var(--wumate-hover-overlay-opacity, .6) !important;
+}
+
+a:focus-visible .wumate-hover__text {
+	opacity: 1;
+	transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.wumate-hover > img[data-wumate-layer],
+	.wumate-hover__text {
+		transition: opacity .2s ease !important;
+		transform: none !important;
+		clip-path: none !important;
+	}
+}

@@ -1,0 +1,207 @@
+/* Wumate — Rule Debugger (store managers only) */
+.wumate-rdbg {
+	position: fixed;
+	z-index: 100000;
+	right: 16px;
+	bottom: 16px;
+	width: min(440px, calc(100vw - 32px));
+	max-height: min(70vh, 640px);
+	display: flex;
+	flex-direction: column;
+	border: 1px solid #dcdcde;
+	border-radius: 10px;
+	background: #fff;
+	color: #1d2327;
+	box-shadow: 0 12px 40px rgba(0, 0, 0, .18);
+	font: 13px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	text-align: left;
+}
+
+.wumate-rdbg[hidden] {
+	display: none;
+}
+
+.wumate-rdbg__head {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 10px 12px;
+	border-bottom: 1px solid #eee;
+	background: #8932a4;
+	border-radius: 10px 10px 0 0;
+	color: #fff;
+}
+
+.wumate-rdbg__note {
+	flex: 1;
+	opacity: .8;
+	font-size: 11px;
+}
+
+.wumate-rdbg__head button {
+	padding: 2px 8px;
+	border: 1px solid rgba(255, 255, 255, .5);
+	border-radius: 4px;
+	background: transparent;
+	color: #fff;
+	font: inherit;
+	font-size: 12px;
+	line-height: 1.4;
+	cursor: pointer;
+}
+
+.wumate-rdbg__close {
+	font-size: 16px !important;
+}
+
+.wumate-rdbg__body {
+	overflow: auto;
+	padding: 10px 12px 12px;
+}
+
+.wumate-rdbg h4 {
+	margin: 12px 0 6px;
+	font-size: 11px;
+	letter-spacing: .04em;
+	text-transform: uppercase;
+	color: #646970;
+}
+
+.wumate-rdbg__ctx {
+	display: grid;
+	grid-template-columns: auto 1fr;
+	gap: 2px 10px;
+	margin: 0;
+	padding: 8px 10px;
+	border-radius: 6px;
+	background: #f6f7f7;
+}
+
+.wumate-rdbg__ctx dt {
+	color: #646970;
+}
+
+.wumate-rdbg__ctx dd {
+	margin: 0;
+	font-weight: 600;
+}
+
+.wumate-rdbg__list,
+.wumate-rdbg__checks {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.wumate-rdbg__item {
+	margin: 0 0 8px;
+	padding: 8px 10px;
+	border: 1px solid #e0e0e0;
+	border-left-width: 4px;
+	border-radius: 6px;
+}
+
+.wumate-rdbg__item.is-match {
+	border-left-color: #00a32a;
+}
+
+.wumate-rdbg__item.is-miss {
+	border-left-color: #c3c4c7;
+}
+
+.wumate-rdbg__row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+}
+
+.wumate-rdbg__pill {
+	padding: 0 6px;
+	border-radius: 999px;
+	font-size: 10px;
+	font-weight: 700;
+	text-transform: uppercase;
+	background: #f0f0f1;
+	color: #50575e;
+}
+
+.is-match .wumate-rdbg__pill {
+	background: #e6f6ea;
+	color: #00731f;
+}
+
+.wumate-rdbg__product {
+	color: #646970;
+}
+
+.wumate-rdbg__action {
+	margin: 2px 0 0;
+	color: #50575e;
+}
+
+.wumate-rdbg__checks {
+	margin-top: 4px;
+}
+
+.wumate-rdbg__checks li {
+	margin: 0;
+}
+
+.wumate-rdbg__checks .ok span {
+	color: #00a32a;
+	font-weight: 700;
+}
+
+.wumate-rdbg__checks .no span {
+	color: #d63638;
+	font-weight: 700;
+}
+
+.wumate-rdbg__meta {
+	margin-top: 4px;
+	color: #8c8f94;
+	font-size: 11px;
+}
+
+.wumate-rdbg__empty {
+	margin: 0;
+	color: #646970;
+}
+
+.wumate-rdbg__fab {
+	position: fixed;
+	z-index: 99999;
+	left: 16px;
+	bottom: 16px;
+	padding: 6px 12px;
+	border-radius: 999px;
+	background: #8932a4;
+	color: #fff !important;
+	font: 600 12px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	text-decoration: none !important;
+	box-shadow: 0 4px 14px rgba(0, 0, 0, .2);
+}
+
+#wpadminbar .wumate-rules-debug-toggle > .ab-item {
+	background: #8932a4 !important;
+	color: #fff !important;
+}
+
+/* Settings page copy (admin) */
+.wumate-rdbg--admin {
+	position: static;
+	width: auto;
+	max-width: 720px;
+	max-height: none;
+	box-shadow: none;
+	border: 0;
+	background: transparent;
+	font: inherit;
+}
+
+.form-table.wumate-rdbg-table th,
+.wumate_panel_wrapper .form-table.wumate-rdbg-table th {
+	vertical-align: top !important;
+	padding-top: 20px;
+}

@@ -1,0 +1,75 @@
+/* Wumate — Cart notices. */
+.wumate-live[hidden] {
+	display: none !important;
+}
+
+.wumate-cart-notice {
+	display: flex;
+	align-items: flex-start;
+	gap: .7em;
+	clear: both;
+	width: 100%;
+	box-sizing: border-box;
+	margin: 0 0 1em;
+	padding: .85em 1em;
+	border: 1px solid var(--wumate-notice-border);
+	border-inline-start-width: 4px;
+	border-radius: 6px;
+	background: var(--wumate-notice-bg);
+	color: var(--wumate-notice-text);
+	line-height: 1.5;
+	text-align: start;
+}
+
+.wumate-cart-notice--info {
+	--wumate-notice-bg: #eff6ff;
+	--wumate-notice-border: #3b82f6;
+	--wumate-notice-text: #1e3a8a;
+}
+
+.wumate-cart-notice--warning {
+	--wumate-notice-bg: #fffbeb;
+	--wumate-notice-border: #f59e0b;
+	--wumate-notice-text: #78350f;
+}
+
+.wumate-cart-notice--success {
+	--wumate-notice-bg: #f0fdf4;
+	--wumate-notice-border: #22c55e;
+	--wumate-notice-text: #14532d;
+}
+
+.wumate-cart-notice__icon {
+	display: inline-flex;
+	flex: 0 0 auto;
+	margin-top: .1em;
+	color: var(--wumate-notice-border);
+}
+
+.wumate-cart-notice__icon svg {
+	display: block;
+}
+
+.wumate-cart-notice__text {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.wumate-cart-notice__text > :first-child {
+	margin-top: 0;
+}
+
+.wumate-cart-notice__text > :last-child {
+	margin-bottom: 0;
+}
+
+.wumate-cart-notice__text a {
+	color: inherit;
+	font-weight: 600;
+	text-decoration: underline;
+}
+
+/* Inside the cart table form (above / below the items). */
+.woocommerce-cart-form .wumate-live--notices {
+	margin: 0 0 1em;
+}

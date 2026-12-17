@@ -1,0 +1,635 @@
+/* =========================
+   Wumate Cart Panel
+   Theme: #ED6387 #FBAC3E #8932a4
+   CSS variables and body scroll-lock live in wumate-popup.css (loaded first).
+========================= */
+
+span.wumate-meta-stock {
+    display: block;
+}
+
+/* overlay + panel wrapper */
+.wumate-cart-panel{
+	position: fixed;
+	inset: 0;
+	z-index: 99999;
+	display: none;
+}
+.wumate-cart-panel.is-open{
+	display:block;
+}
+
+/* overlay */
+.wumate-cart-panel__overlay{
+	position:absolute;
+	inset:0;
+	background: rgba(17,24,39,.45);
+	backdrop-filter: blur(2px);
+}
+
+/* sidebar drawer */
+.wumate-cart-panel__sidebar{
+	position:absolute;
+	top:0;
+	right:0;
+	width: min(420px, 92vw);
+	height:100%;
+	background: var(--wumate-bg);
+	box-shadow: -12px 0 35px rgba(0,0,0,.18);
+	display:flex;
+	flex-direction:column;
+	border-left: 1px solid var(--wumate-border);
+	overflow:hidden;
+}
+
+/* header */
+.wumate-cart-panel__header{
+	display:flex;
+	align-items:center;
+	justify-content:space-between;
+	gap:12px;
+	padding:16px 16px;
+	color:#fff;
+	background: linear-gradient(90.38deg, var(--wumate-pink) -2.94%, var(--wumate-orange-deep) 128.97%);
+	border-bottom: 0;
+}
+
+/* If you have h3/h2 inside header */
+.wumate-cart-panel__header h2,
+.wumate-cart-panel__header h3,
+.wumate-cart-panel__header .wumate-cart-title{
+	margin:0;
+	font-size:18px;
+	font-weight:800;
+	letter-spacing:.2px;
+	color:#fff;
+}
+
+/* close button */
+.wumate-cart-panel__close{
+	background: rgba(255,255,255,.14);
+	border: 1px solid rgba(255,255,255,.35);
+	color:#fff;
+	width:40px;
+	height:40px;
+	border-radius: 12px;
+	cursor:pointer;
+	display:inline-flex;
+	align-items:center;
+	justify-content:center;
+	font-size: 22px;
+	line-height: 1;
+	transition: .15s ease;
+	margin-left:auto;
+}
+.wumate-cart-panel__close:hover{
+	background: rgba(255,255,255,.22);
+}
+/* Opening the panel focuses this button: theme button:focus / :active
+ * styles (e.g. Astra's solid blue) must not change it. Keyboard focus
+ * gets a white ring instead. */
+.wumate-cart-panel .wumate-cart-panel__close,
+.wumate-cart-panel .wumate-cart-panel__close:focus,
+.wumate-cart-panel .wumate-cart-panel__close:active{
+	background: rgba(255,255,255,.14);
+	border: 1px solid rgba(255,255,255,.35);
+	color: #fff;
+	box-shadow: none;
+	outline: none;
+}
+@media (hover: hover){
+	.wumate-cart-panel .wumate-cart-panel__close:hover{
+		background: rgba(255,255,255,.22);
+		border-color: rgba(255,255,255,.5);
+		color: #fff;
+	}
+}
+.wumate-cart-panel .wumate-cart-panel__close:focus-visible{
+	outline: 2px solid #fff;
+	outline-offset: 2px;
+}
+
+/* inner scroll area */
+.wumate-cart-panel-inner{
+	flex: 1 1 auto;
+	overflow:auto;
+	padding: 14px 14px 0;
+}
+
+/* empty message */
+.wumate-cart-empty{
+	padding: 16px 14px;
+	color: var(--wumate-muted);
+	font-weight: 700;
+	text-align:center;
+}
+
+/* =========================
+   Items list
+========================= */
+
+.wumate-cp-items{
+	display:flex;
+	flex-direction:column;
+	gap: 12px;
+	padding-bottom: 12px;
+}
+
+/* item card (upgrade from simple row) */
+.wumate-cp-item{
+	display:grid;
+	grid-template-columns: 64px 1fr auto;
+	gap: 12px;
+	align-items:start;
+	padding: 12px;
+	border: 1px solid var(--wumate-border);
+	border-radius: 14px;
+	background: #fff;
+}
+
+/* thumb */
+.wumate-cp-thumb img{
+	width:64px;
+	height:64px;
+	object-fit: cover;
+	border-radius: 12px;
+	background: var(--wumate-soft);
+	border: 1px solid var(--wumate-border);
+}
+
+/* name + link */
+.wumate-cp-name{
+	margin: 0;
+}
+.wumate-cp-name a{
+	text-decoration:none;
+	color: var(--wumate-text);
+	font-weight: 800;
+	font-size: 14px;
+	line-height: 1.25;
+}
+.wumate-cp-name a:hover{
+	color: var(--wumate-purple);
+}
+
+/* variation */
+.wumate-cp-variation{
+	margin-top: 4px;
+	font-size: 12px;
+	font-weight: 600;
+	color: var(--wumate-muted);
+	opacity: 1;
+}
+
+/* line total */
+.wumate-cp-line-total{
+	white-space: nowrap;
+	font-weight: 700;
+	color: var(--wumate-dark);
+	font-size: 14px;
+	align-self: start;
+	padding-top: 2px;
+}
+
+/* Card grid: image | name + qty | price above ×.
+ * (× used to wrap onto its own row under the image.) */
+.wumate-cp-thumb{
+	grid-column: 1;
+	grid-row: 1 / span 2;
+}
+.wumate-cp-meta{
+	grid-column: 2;
+	grid-row: 1 / span 2;
+	min-width: 0;
+}
+.wumate-cp-line-total{
+	grid-column: 3;
+	grid-row: 1;
+	justify-self: end;
+}
+.wumate-cart-panel .wumate-cp-remove{
+	grid-column: 3;
+	grid-row: 2;
+	justify-self: end;
+	align-self: end;
+	margin: 0;
+	padding: 0;
+	font-size: 16px;
+	line-height: 1;
+}
+
+/* A product inside another line (e.g. a product bundle): fixed quantity,
+ * no remove; shown smaller and indented under its bundle. */
+.wumate-cp-item--part{
+	grid-template-columns: 40px 1fr auto;
+	gap: 10px;
+	margin-left: 20px;
+	padding: 8px 12px;
+	background: var(--wumate-soft, #f8f8fa);
+}
+.wumate-cp-item--part .wumate-cp-thumb img{
+	width: 40px;
+	height: 40px;
+	border-radius: 8px;
+}
+.wumate-cp-item--part .wumate-cp-name a{
+	font-size: 13px;
+	font-weight: 700;
+}
+.wumate-cp-qty-fixed{
+	margin-top: 4px;
+	font-size: 12px;
+	font-weight: 600;
+	color: var(--wumate-muted);
+}
+
+/* refused change (e.g. a bundle item's quantity) */
+.wumate-cp-error{
+	margin: 0 14px 10px;
+	padding: 8px 12px;
+	border-radius: 10px;
+	background: #fdecec;
+	color: #8a1c1c;
+	font-size: 13px;
+	line-height: 1.4;
+}
+
+/* remove button */
+.wumate-cp-remove{
+	width: 32px;
+	height: 32px;
+	border-radius: 10px;
+	border: 1px solid var(--wumate-border);
+	background: var(--wumate-soft);
+	color: var(--wumate-dark);
+	cursor:pointer;
+	display:inline-flex;
+	align-items:center;
+	justify-content:center;
+	transition: .15s ease;
+}
+/* Theme button:hover / :focus / :active styles (e.g. Astra's blue) must not
+ * reach these small controls: keep the resting look in every state. Wumate's
+ * own hover below (mouse only) is more specific. */
+.wumate-cart-panel .wumate-cp-remove,
+.wumate-cart-panel .wumate-cp-remove:hover,
+.wumate-cart-panel .wumate-cp-remove:focus,
+.wumate-cart-panel .wumate-cp-remove:active,
+.wumate-cart-panel .wumate-cp-qty button,
+.wumate-cart-panel .wumate-cp-qty button:hover,
+.wumate-cart-panel .wumate-cp-qty button:focus,
+.wumate-cart-panel .wumate-cp-qty button:active{
+	border: 1px solid var(--wumate-border);
+	background: var(--wumate-soft);
+	color: var(--wumate-dark);
+	box-shadow: none;
+	text-decoration: none;
+}
+
+/* Hover only with a real mouse (on touch screens :hover sticks to whatever
+ * is under the finger after the panel is rebuilt), and not while the panel
+ * is "settling" after a rebuild until the mouse moves (the next line's
+ * button slides under the pointer). Keyboard focus gets the same look. */
+@media (hover: hover){
+	.wumate-cart-panel:not(.wumate-cp-settling) .wumate-cp-remove:hover{
+		background: rgba(237,99,135,.12);
+		border-color: rgba(237,99,135,.35);
+		color: var(--wumate-pink);
+	}
+}
+.wumate-cp-remove:focus-visible{
+	background: rgba(237,99,135,.12);
+	border-color: rgba(237,99,135,.35);
+	color: var(--wumate-pink);
+	outline: 2px solid var(--wumate-pink);
+	outline-offset: 2px;
+}
+
+/* The line being removed fades at once (feedback while the request runs). */
+.wumate-cp-item{
+	transition: opacity .2s ease;
+}
+.wumate-cp-item.is-removing{
+	opacity: .4;
+	pointer-events: none;
+}
+
+/* qty row */
+.wumate-cp-qty{
+	display:inline-flex;
+	align-items:center;
+	gap: 8px;
+	margin-top: 10px;
+}
+
+/* qty buttons */
+.wumate-cp-qty button{
+	width: 34px;
+	height: 34px;
+	padding: 0;
+	border-radius: 10px;
+	border: 1px solid var(--wumate-border);
+	background: var(--wumate-soft);
+	color: var(--wumate-dark);
+	font-weight: 500;
+	cursor: pointer;
+	transition: .15s ease;
+}
+@media (hover: hover){
+	.wumate-cart-panel:not(.wumate-cp-settling) .wumate-cp-qty button:hover{
+		border-color: rgba(137,50,164,.35);
+		background: rgba(137,50,164,.08);
+		color: var(--wumate-purple);
+	}
+}
+.wumate-cp-qty button:focus-visible{
+	border-color: rgba(137,50,164,.35);
+	background: rgba(137,50,164,.08);
+	color: var(--wumate-purple);
+	outline: 2px solid var(--wumate-purple);
+	outline-offset: 2px;
+}
+
+/* qty input (theme input styles often set width:100%) */
+.wumate-cart-panel .wumate-cp-qty-input{
+	flex: 0 0 56px;
+	width: 56px;
+	max-width: 56px;
+	min-height: 0;
+	margin: 0;
+	-moz-appearance: textfield;
+	appearance: textfield;
+}
+.wumate-cart-panel .wumate-cp-qty-input::-webkit-outer-spin-button,
+.wumate-cart-panel .wumate-cp-qty-input::-webkit-inner-spin-button{
+	-webkit-appearance: none;
+	margin: 0;
+}
+.wumate-cp-qty-input{
+	width: 56px;
+	height: 34px;
+	padding: 0 6px;
+	text-align: center;
+	border-radius: 10px;
+	border: 1px solid var(--wumate-border);
+	background: #fff;
+	font-weight: 400;
+	color: var(--wumate-dark);
+	box-shadow: none;
+	outline: none;
+	font-size: 16px;
+}
+.wumate-cp-qty-input:focus{
+	border-color: rgba(237,99,135,.45);
+	box-shadow: 0 0 0 3px rgba(237,99,135,.12);
+}
+
+/* =========================
+   Summary + footer
+========================= */
+
+.wumate-cp-summary{
+	padding: 12px 0 0;
+	border-top: 0;
+}
+
+.wumate-cp-subtotal{
+	display:flex;
+	align-items:center;
+	justify-content:space-between;
+	padding: 10px 12px;
+	background: var(--wumate-soft);
+	border: 1px solid var(--wumate-border);
+	border-radius: 14px;
+	font-weight: 600;
+	color: var(--wumate-dark);
+}
+.wumate-cp-note{
+	font-size: 12px;
+	color: var(--wumate-muted);
+	opacity: 1;
+	margin-top: 8px;
+}
+
+/* footer buttons container */
+.wumate-cart-panel__footer{
+	border-top: 1px solid var(--wumate-border);
+	border-bottom: none;
+	margin-top:auto;
+	padding: 14px;
+	display:flex;
+	gap: 10px;
+	background: #fff;
+}
+
+/* buttons (assumes anchors/buttons inside footer) */
+.wumate-cart-panel__footer a,
+.wumate-cart-panel__footer button{
+	flex:1;
+	height: 44px;
+	border-radius: 14px;
+	display:inline-flex;
+	align-items:center;
+	justify-content:center;
+	text-decoration:none;
+	font-weight: 500;
+	cursor:pointer;
+	border: 1px solid transparent;
+	transition: .15s ease;
+}
+
+/* If your first is View cart */
+.wumate-cart-panel__footer a:first-child{
+	background:#fff;
+	border-color: rgba(137,50,164,.35);
+	color: var(--wumate-purple);
+}
+.wumate-cart-panel__footer a:first-child:hover{
+	background: rgba(137,50,164,.08);
+}
+
+/* If your second is Checkout */
+.wumate-cart-panel__footer a:last-child,
+.wumate-cart-panel__footer .checkout{
+	background: linear-gradient(90.38deg, var(--wumate-pink) -2.94%, var(--wumate-orange-deep) 128.97%);
+	color:#fff;
+}
+.wumate-cart-panel__footer a:last-child:hover,
+.wumate-cart-panel__footer .checkout:hover{
+	filter: brightness(0.98);
+}
+
+/* Theme button styles (e.g. Divi's `.woocommerce a.button`: 20px outlined
+ * button, transparent background, hover arrow and extra padding) must not
+ * restyle these two; the values below are what they look like by default. */
+.wumate-cart-panel .wumate-cart-panel__footer a.button,
+.wumate-cart-panel .wumate-cart-panel__footer a.button:hover,
+.wumate-cart-panel .wumate-cart-panel__footer a.button:focus,
+.wumate-cart-panel .wumate-cart-panel__footer a.button:active{
+	height: 44px;
+	margin: 0;
+	padding: 0 12px;
+	border: 0;
+	border-radius: 14px;
+	font-size: 16px;
+	font-weight: 500;
+	/* !important: Divi forces `line-height: 1.7em !important` (and block
+	 * display) on WooCommerce buttons, which pushes the label to the top. */
+	display: inline-flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	line-height: 16px !important;
+	letter-spacing: normal;
+	text-transform: none;
+	text-align: center;
+	box-shadow: none;
+}
+.wumate-cart-panel .wumate-cart-panel__footer a.button::before,
+.wumate-cart-panel .wumate-cart-panel__footer a.button::after{
+	content: none;
+	display: none;
+}
+.wumate-cart-panel .wumate-cart-panel__footer a.button:first-child{
+	background: #fff;
+	color: var(--wumate-purple);
+}
+.wumate-cart-panel .wumate-cart-panel__footer a.button:first-child:hover{
+	background: rgba(137,50,164,.08);
+}
+.wumate-cart-panel .wumate-cart-panel__footer a.button.checkout{
+	background: linear-gradient(90.38deg, var(--wumate-pink) -2.94%, var(--wumate-orange-deep) 128.97%);
+	color: #fff;
+}
+
+/* Mobile: full width */
+@media (max-width: 420px){
+	.wumate-cart-panel__sidebar{
+		width: 100vw;
+		max-width: 100vw;
+	}
+}
+
+/* =========================
+   "You may also like" (Cross-Sell module, side cart mode):
+   a horizontal row of small cards below the subtotal.
+========================= */
+
+.wumate-cp-xsell{
+	margin: 16px 0 4px;
+	padding-top: 14px;
+	border-top: 1px solid var(--wumate-border);
+}
+
+.wumate-cart-panel .wumate-cp-xsell__title{
+	margin: 0 0 10px;
+	font-size: 14px;
+	font-weight: 700;
+	line-height: 1.3;
+	color: var(--wumate-dark);
+}
+
+.wumate-cart-panel ul.wumate-cp-xsell__list{
+	display: flex;
+	gap: 10px;
+	margin: 0 -14px;
+	padding: 0 14px 10px;
+	list-style: none;
+	overflow-x: auto;
+	scroll-snap-type: x mandatory;
+	scroll-padding: 0 14px;
+	-webkit-overflow-scrolling: touch;
+}
+
+.wumate-cart-panel .wumate-cp-xsell__item{
+	box-sizing: border-box;
+	flex: 0 0 136px;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	margin: 0;
+	padding: 8px;
+	border: 1px solid var(--wumate-border);
+	border-radius: 14px;
+	background: #fff;
+	scroll-snap-align: start;
+}
+
+.wumate-cart-panel .wumate-cp-xsell__link{
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	color: var(--wumate-text);
+	text-decoration: none;
+}
+
+.wumate-cart-panel .wumate-cp-xsell__media{
+	display: block;
+	line-height: 0;
+}
+
+.wumate-cart-panel .wumate-cp-xsell__media img{
+	width: 100%;
+	height: auto;
+	aspect-ratio: 1;
+	margin: 0;
+	object-fit: cover;
+	border-radius: 10px;
+	background: var(--wumate-soft);
+}
+
+/* Sale shows in the price; badges would crowd a 136px card. */
+.wumate-cart-panel .wumate-cp-xsell__media .wumate-badges{
+	display: none;
+}
+
+.wumate-cart-panel .wumate-cp-xsell__name{
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+	font-size: 13px;
+	font-weight: 600;
+	line-height: 1.3;
+}
+
+.wumate-cart-panel .wumate-cp-xsell__link:hover .wumate-cp-xsell__name{
+	color: var(--wumate-purple);
+}
+
+.wumate-cart-panel .wumate-cp-xsell__price{
+	font-size: 13px;
+	line-height: 1.3;
+	color: var(--wumate-dark);
+}
+
+.wumate-cart-panel .wumate-cp-xsell__price del{
+	color: var(--wumate-muted);
+	opacity: .8;
+}
+
+.wumate-cart-panel .wumate-cp-xsell__price ins{
+	text-decoration: none;
+}
+
+.wumate-cart-panel .wumate-cp-xsell__actions{
+	margin-top: auto;
+	padding-top: 4px;
+}
+
+.wumate-cart-panel .wumate-cp-xsell__actions .button{
+	display: block;
+	width: 100%;
+	min-height: 0;
+	margin: 0;
+	padding: 7px 8px;
+	border-radius: 10px;
+	font-size: 12.5px;
+	line-height: 1.25;
+	text-align: center;
+	white-space: normal;
+}
+
+/* The panel is rebuilt right after the add; WooCommerce's "View cart" link would only flash. */
+.wumate-cart-panel .wumate-cp-xsell__actions .added_to_cart{
+	display: none;
+}

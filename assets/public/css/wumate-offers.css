@@ -1,0 +1,122 @@
+/* Wumate — offers: free gift, BOGO deal tag, Smart Rules messages + popup */
+
+/* Free gift line: "Offer: Free Gift" (classic cart item data + cart/checkout blocks) */
+dd.variation-Offer,
+.wc-block-components-product-details__offer .wc-block-components-product-details__value {
+	display: inline-block;
+	margin: 0;
+	padding: 1px 8px;
+	border-radius: 999px;
+	background: #d6336c;
+	color: #fff;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: .02em;
+	text-transform: uppercase;
+	line-height: 1.6;
+}
+
+dd.variation-Offer p {
+	margin: 0;
+	color: inherit;
+}
+
+dt.variation-Offer,
+.wc-block-components-product-details__offer .wc-block-components-product-details__name {
+	position: absolute !important;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	white-space: nowrap;
+}
+
+.wumate-gift-free {
+	color: #0a7f3f;
+	font-weight: 700;
+}
+
+/* BOGO deal tag on product pages */
+.wumate-offer-tag {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0 0 1em;
+	padding: 6px 12px 6px 6px;
+	border-radius: 999px;
+	background: #fdf0f4;
+	color: #8932a4;
+	font-weight: 600;
+	line-height: 1.3;
+}
+
+.wumate-offer-tag__icon {
+	display: inline-grid;
+	place-items: center;
+	width: 22px;
+	height: 22px;
+	border-radius: 50%;
+	background: #d6336c;
+	color: #fff;
+	font-size: 12px;
+	font-weight: 700;
+}
+
+/* Smart Rules: urgency message (product page) */
+.wumate-rule-urgency {
+	--wumate-urgency-color: #d63638;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0 0 1em;
+	color: var(--wumate-urgency-color);
+	font-weight: 600;
+	line-height: 1.4;
+}
+
+.wumate-rule-urgency__dot {
+	flex: none;
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: currentColor;
+	animation: wumate-rule-pulse 1.6s ease-out infinite;
+}
+
+@keyframes wumate-rule-pulse {
+	0%   { box-shadow: 0 0 0 0 color-mix(in srgb, currentColor 55%, transparent); }
+	100% { box-shadow: 0 0 0 8px transparent; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.wumate-rule-urgency__dot { animation: none; }
+}
+
+/* Smart Rules: popup */
+.wumate-rule-popup {
+	max-width: 440px;
+	padding: 8px 4px 4px;
+	text-align: center;
+}
+
+.wumate-rule-popup__title {
+	margin: 0 0 .5em;
+	font-size: 1.4em;
+	line-height: 1.25;
+}
+
+.wumate-rule-popup__text > :last-child {
+	margin-bottom: 0;
+}
+
+.wumate-rule-popup__actions {
+	margin: 1.25em 0 0;
+}
+
+.wumate-rule-popup__ok.button {
+	min-width: 140px;
+	border-radius: 999px;
+	background: #8932a4;
+	border-color: #8932a4;
+	color: #fff;
+}

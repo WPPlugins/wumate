@@ -1,0 +1,29 @@
+/* Wumate — Estimated delivery date (single product). */
+.wumate-delivery {
+	display: flex;
+	align-items: center;
+	gap: .6em;
+	clear: both;
+	width: 100%;
+	margin: 1em 0;
+	padding: 0;
+	line-height: 1.45;
+	text-align: start;
+}
+
+.wumate-delivery__icon {
+	display: inline-flex;
+	flex: 0 0 auto;
+	color: var(--wumate-delivery-icon, #8932a4);
+}
+
+.wumate-delivery__icon svg {
+	display: block;
+	width: 22px;
+	height: 22px;
+}
+
+.wumate-delivery__date {
+	font-weight: 600;
+	white-space: nowrap;
+}

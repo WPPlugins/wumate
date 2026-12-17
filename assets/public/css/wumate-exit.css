@@ -1,0 +1,169 @@
+/* Wumate — Exit intent popup. Frame: wumate-popup.css. */
+#wumate-exit .wumate-popup-inner {
+	max-width: min(640px, 92vw);
+	padding: 0;
+	overflow-x: hidden;
+}
+
+.wumate-exit {
+	--wumate-exit-accent: #8932a4;
+	display: grid;
+	color: #111827;
+	text-align: center;
+}
+
+.wumate-exit--has-image {
+	grid-template-columns: 42% 1fr;
+	text-align: start;
+}
+
+.wumate-exit__media {
+	position: relative;
+	min-height: 220px;
+	overflow: hidden;
+	background: #f1f5f9;
+}
+
+.wumate-popup .wumate-exit__image {
+	position: absolute;
+	inset: 0;
+	display: block;
+	width: 100%;
+	height: 100%;
+	max-width: none;
+	max-height: none;
+	object-fit: cover;
+	object-position: center;
+}
+
+.wumate-exit__body {
+	padding: 32px 28px 26px;
+}
+
+.wumate-popup .wumate-exit__title {
+	margin: 0 24px 10px 0;
+	color: #111827;
+	font-size: 1.5em;
+	line-height: 1.25;
+}
+
+.wumate-exit:not(.wumate-exit--has-image) .wumate-exit__title {
+	margin-inline: 24px;
+}
+
+.wumate-exit__message {
+	color: #4b5563;
+	font-size: 15px;
+	line-height: 1.55;
+}
+
+.wumate-exit__message p {
+	margin: 0 0 .75em;
+}
+
+.wumate-exit__coupon {
+	margin: 16px 0 4px;
+}
+
+.wumate-exit__coupon-label {
+	display: block;
+	margin: 0 0 6px;
+	color: #6b7280;
+	font-size: 13px;
+}
+
+.wumate-exit__coupon-row {
+	display: inline-flex;
+	align-items: stretch;
+	max-width: 100%;
+	border: 2px dashed var(--wumate-exit-accent);
+	border-radius: 10px;
+	overflow: hidden;
+}
+
+.wumate-popup .wumate-exit__code {
+	padding: 8px 14px;
+	background: transparent;
+	color: var(--wumate-exit-accent);
+	font-size: 18px;
+	font-weight: 700;
+	letter-spacing: .06em;
+	word-break: break-all;
+}
+
+.wumate-popup button.wumate-exit__copy,
+.wumate-popup button.wumate-exit__copy:hover {
+	margin: 0;
+	padding: 0 14px;
+	border: 0;
+	border-radius: 0;
+	background: var(--wumate-exit-accent);
+	box-shadow: none;
+	color: #fff;
+	font: inherit;
+	font-size: 13px;
+	font-weight: 600;
+	text-transform: none;
+	cursor: pointer;
+}
+
+.wumate-exit__actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: 10px 16px;
+	margin: 20px 0 0;
+}
+
+.wumate-exit--has-image .wumate-exit__actions {
+	justify-content: flex-start;
+}
+
+.wumate-popup a.wumate-exit__cta.button {
+	margin: 0;
+	border: 0;
+	border-radius: 8px;
+	background: var(--wumate-exit-accent);
+	color: #fff;
+	text-decoration: none;
+}
+
+.wumate-popup button.wumate-exit__dismiss,
+.wumate-popup button.wumate-exit__dismiss:hover {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: none;
+	box-shadow: none;
+	color: #6b7280;
+	font: inherit;
+	font-size: 14px;
+	text-decoration: underline;
+	text-transform: none;
+	cursor: pointer;
+}
+
+@media (max-width: 600px) {
+	.wumate-exit--has-image {
+		grid-template-columns: 1fr;
+		text-align: center;
+	}
+
+	.wumate-exit__media {
+		min-height: 0;
+		height: 180px;
+	}
+
+	.wumate-exit--has-image .wumate-exit__actions {
+		justify-content: center;
+	}
+
+	.wumate-exit__body {
+		padding: 24px 18px 20px;
+	}
+
+	.wumate-popup .wumate-exit__title {
+		margin-inline: 24px;
+	}
+}

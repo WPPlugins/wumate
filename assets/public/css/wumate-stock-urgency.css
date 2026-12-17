@@ -1,0 +1,61 @@
+/* Wumate — Stock urgency + "people viewing" */
+.wumate-stock-urgency {
+	--wumate-urgency-color: #d63638;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0 0 1em;
+	color: var(--wumate-urgency-color);
+	font-weight: 600;
+	line-height: 1.4;
+}
+
+.wumate-stock-urgency.stock,
+.woocommerce div.product .wumate-stock-urgency.stock {
+	color: var(--wumate-urgency-color);
+}
+
+.wumate-stock-urgency__dot {
+	flex: none;
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: currentColor;
+	box-shadow: 0 0 0 0 currentColor;
+	animation: wumate-urgency-pulse 1.6s ease-out infinite;
+}
+
+@keyframes wumate-urgency-pulse {
+	0%   { box-shadow: 0 0 0 0 color-mix(in srgb, currentColor 55%, transparent); }
+	100% { box-shadow: 0 0 0 8px transparent; }
+}
+
+.wumate-stock-urgency--loop {
+	justify-content: center;
+	margin: .3em 0 .6em;
+	font-size: 12px;
+}
+
+.wumate-viewers {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	margin: .75em 0 1em;
+	color: #4b5563;
+	font-size: 14px;
+}
+
+.wumate-viewers[hidden] {
+	display: none;
+}
+
+.wumate-viewers__icon {
+	display: inline-flex;
+	color: #6b7280;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.wumate-stock-urgency__dot {
+		animation: none;
+	}
+}

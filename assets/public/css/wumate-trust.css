@@ -1,0 +1,63 @@
+/* Wumate — Trust Badges (single product). Reset list styles themes apply. */
+.wumate-trust {
+	clear: both;
+	width: 100%;
+	margin: 1.25em 0;
+	padding: 0;
+}
+
+.wumate-trust .wumate-trust__title {
+	margin: 0 0 .6em;
+	font-size: .95em;
+	font-weight: 600;
+}
+
+.wumate-trust ul.wumate-trust__list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: .6em 1.4em;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.wumate-trust ul.wumate-trust__list li.wumate-trust__item {
+	display: flex;
+	align-items: center;
+	gap: .5em;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	background: none;
+	border: 0;
+	font-size: .9em;
+	line-height: 1.3;
+}
+
+.wumate-trust li.wumate-trust__item::before,
+.wumate-trust li.wumate-trust__item::after {
+	content: none;
+	display: none;
+}
+
+.wumate-trust .wumate-trust__icon {
+	display: inline-flex;
+	flex: 0 0 auto;
+	width: 26px;
+	height: 26px;
+	align-items: center;
+	justify-content: center;
+	color: var(--wumate-trust-icon, #8932a4);
+}
+
+.wumate-trust .wumate-trust__icon svg,
+.wumate-trust .wumate-trust__icon img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	max-width: none;
+	margin: 0;
+	object-fit: contain;
+	border-radius: 0;
+	box-shadow: none;
+}

@@ -1,0 +1,92 @@
+/* Wumate — Product Badges */
+.wumate-badge-anchor {
+	display: block;
+	position: relative;
+	margin: 0;
+	padding: 0;
+}
+
+.wumate-has-badges,
+.wc-block-components-product-image:has(> .wumate-badges),
+.sv-pcard__media:has(> .wumate-badges) {
+	position: relative;
+}
+
+.wumate-badges {
+	position: absolute;
+	top: 10px;
+	z-index: 5;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	margin: 0;
+	padding: 0;
+	pointer-events: none;
+}
+
+.wumate-badges--top-left  { left: 10px;  align-items: flex-start; }
+.wumate-badges--top-right { right: 10px; align-items: flex-end; }
+
+.wumate-badge {
+	display: inline-block;
+	padding: 3px 8px;
+	border-radius: 3px;
+	background-color: #111827;
+	color: #fff;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.4;
+	letter-spacing: .02em;
+	white-space: nowrap;
+	text-transform: none;
+}
+
+/* Product card without its image (block themes, Shop Loop "Featured image"
+ * off): badges in a row where the image was. */
+.wumate-badges-noimage > .wumate-badges {
+	position: static;
+	flex-direction: row;
+	flex-wrap: wrap;
+	margin: 0 0 8px;
+}
+
+.wumate-badges-noimage > .wumate-badges--top-right {
+	justify-content: flex-end;
+}
+
+/* Badges inside the Hover Effects wrapper (one-cell grid). */
+.wumate-hover > .wumate-badges {
+	z-index: 5;
+	line-height: normal;
+}
+
+/* Themes that center a small image inside a wider box (OceanWP mobile):
+ * pin the badges to the image itself where CSS anchor positioning exists.
+ * The anchor() fallbacks keep the plain wrapper position otherwise. */
+@supports (anchor-scope: all) {
+	.wumate-badge-anchor,
+	.wumate-hover {
+		anchor-scope: --wumate-badge-img;
+	}
+
+	.wumate-badge-anchor > img:first-of-type,
+	.wumate-hover > img:first-of-type {
+		anchor-name: --wumate-badge-img;
+	}
+
+	.wumate-badge-anchor > .wumate-badges,
+	.wumate-hover > .wumate-badges {
+		position-anchor: --wumate-badge-img;
+		top: calc(anchor(top, 0px) + 10px);
+	}
+
+	.wumate-badge-anchor > .wumate-badges--top-right,
+	.wumate-hover > .wumate-badges--top-right {
+		right: calc(anchor(right, 0px) + 10px);
+	}
+
+	.wumate-badge-anchor > .wumate-badges--top-left,
+	.wumate-hover > .wumate-badges--top-left {
+		left: calc(anchor(left, 0px) + 10px);
+	}
+}

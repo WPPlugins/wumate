@@ -1,0 +1,118 @@
+/* Wumate — Buy Now button.
+ * Inherits the theme's .button sizing/typography; only colors are set here
+ * (with !important so theme button colors don't override the chosen style). */
+form.cart .wumate-buy-now.button,
+.wumate-buy-now.button {
+	margin: 0 0 0 .5em;
+	cursor: pointer;
+	vertical-align: middle;
+	transition: filter .2s ease, background-color .2s ease, color .2s ease;
+}
+
+form.cart .wumate-buy-now--pos-before.button {
+	margin: 0 .5em 0 0;
+}
+
+/* Grid-based forms: stay in the button row. */
+form.cart .wumate-buy-now--pos-after.button,
+form.cart .wumate-buy-now--pos-before.button {
+	grid-column: auto;
+	justify-self: start;
+	width: auto;
+}
+
+/* WooCommerce Add to Cart block (grid: quantity | button | auto). */
+.wp-block-woocommerce-add-to-cart-form form.cart:has(> .wumate-buy-now),
+.wp-block-woocommerce-add-to-cart-form .variations_button:has(> .wumate-buy-now) {
+	grid-template-columns: min-content max-content max-content 1fr;
+}
+
+.wp-block-woocommerce-add-to-cart-form form.cart > .wumate-buy-now--pos-after,
+.wp-block-woocommerce-add-to-cart-form .variations_button > .wumate-buy-now--pos-after {
+	grid-column: 3 / 4 !important;
+}
+
+.wp-block-woocommerce-add-to-cart-form form.cart > .wumate-buy-now--pos-before,
+.wp-block-woocommerce-add-to-cart-form .variations_button > .wumate-buy-now--pos-before {
+	grid-column: 2 / 3 !important;
+}
+
+.wp-block-woocommerce-add-to-cart-form form.cart:has(> .wumate-buy-now--pos-before) > .single_add_to_cart_button,
+.wp-block-woocommerce-add-to-cart-form .variations_button:has(> .wumate-buy-now--pos-before) > .single_add_to_cart_button {
+	grid-column: 3 / 4;
+}
+
+form.cart .wumate-buy-now--pos-below.button {
+	grid-column: 1 / -1;
+	display: block;
+	float: none;
+	clear: both;
+	width: 100%;
+	margin: .75em 0 0;
+	text-align: center;
+}
+
+.wumate-buy-now--primary.button {
+	background: var(--wumate-buy-now-color, #8932a4) !important;
+	border-color: var(--wumate-buy-now-color, #8932a4) !important;
+	color: var(--wumate-buy-now-text, #fff) !important;
+}
+
+.wumate-buy-now--secondary.button {
+	background: color-mix(in srgb, var(--wumate-buy-now-color, #8932a4) 14%, #fff) !important;
+	border-color: transparent !important;
+	color: var(--wumate-buy-now-color, #8932a4) !important;
+}
+
+.wumate-buy-now--outline.button {
+	background: transparent !important;
+	border: 2px solid var(--wumate-buy-now-color, #8932a4) !important;
+	color: var(--wumate-buy-now-color, #8932a4) !important;
+}
+
+.wumate-buy-now.button:hover,
+.wumate-buy-now.button:focus-visible {
+	filter: brightness(.92);
+}
+
+.wumate-buy-now.button.is-loading {
+	opacity: .65;
+	pointer-events: none;
+}
+
+.wumate-buy-now-notice {
+	clear: both;
+	flex-basis: 100%;
+	width: 100%;
+	margin: .5em 0 0;
+	color: #b32d2e;
+	font-size: .9em;
+}
+
+.wumate-buy-now-notice[hidden] {
+	display: none;
+}
+
+@media (max-width: 480px) {
+	form.cart .wumate-buy-now.button {
+		margin: .5em 0 0;
+	}
+}
+
+/* Narrow screens, Add to Cart block: quantity + Add to cart + Buy Now do not
+ * fit on one row (Twenty Twenty-Five at 375px overflowed), so Buy Now gets
+ * its own full-width row below. */
+@media (max-width: 600px) {
+	.wp-block-woocommerce-add-to-cart-form form.cart > .wumate-buy-now,
+	.wp-block-woocommerce-add-to-cart-form .variations_button > .wumate-buy-now {
+		grid-column: 1 / -1 !important;
+		justify-self: stretch;
+		width: 100%;
+		margin: .5em 0 0;
+	}
+
+	.wp-block-woocommerce-add-to-cart-form form.cart:has(> .wumate-buy-now--pos-before) > .single_add_to_cart_button,
+	.wp-block-woocommerce-add-to-cart-form .variations_button:has(> .wumate-buy-now--pos-before) > .single_add_to_cart_button {
+		grid-column: 2 / 3;
+	}
+}

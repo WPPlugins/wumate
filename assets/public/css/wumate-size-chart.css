@@ -1,0 +1,194 @@
+/* Wumate — Size chart link + popup table. Popup frame: wumate-popup.css. */
+.wumate-size-chart-link-wrap {
+	clear: both;
+	width: 100%;
+	margin: .5em 0 1em;
+	text-align: start;
+}
+
+/* Reset theme button styles: this is a text link. */
+button.wumate-size-chart-link,
+button.wumate-size-chart-link:hover,
+button.wumate-size-chart-link:focus {
+	display: inline-flex;
+	align-items: center;
+	gap: .4em;
+	width: auto;
+	min-height: 0;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: 0;
+	background: none;
+	box-shadow: none;
+	color: var(--wumate-size-chart-accent, #8932a4);
+	font: inherit;
+	font-size: .95em;
+	font-weight: 600;
+	line-height: 1.4;
+	letter-spacing: normal;
+	text-transform: none;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+	cursor: pointer;
+}
+
+button.wumate-size-chart-link:focus-visible {
+	outline: 2px solid var(--wumate-size-chart-accent, #8932a4);
+	outline-offset: 3px;
+}
+
+.wumate-size-chart-link__icon {
+	display: inline-flex;
+}
+
+.wumate-size-chart-link__icon svg {
+	display: block;
+	width: 18px;
+	height: 18px;
+}
+
+.wumate-popup .wumate-size-chart {
+	color: var(--wumate-text, #111827);
+	text-align: start;
+}
+
+.wumate-popup .wumate-size-chart__title {
+	margin: 0 32px 14px 0;
+	font-size: 1.25em;
+	line-height: 1.3;
+}
+
+.wumate-size-chart__scroll {
+	max-width: 100%;
+	overflow-x: auto;
+	-webkit-overflow-scrolling: touch;
+}
+
+.wumate-size-chart__scroll:focus-visible {
+	outline: 2px solid var(--wumate-size-chart-accent, #8932a4);
+}
+
+.wumate-popup table.wumate-size-chart__table {
+	width: 100%;
+	margin: 0;
+	border: 0;
+	border-collapse: collapse;
+	font-size: 14px;
+	line-height: 1.4;
+}
+
+.wumate-popup table.wumate-size-chart__table th,
+.wumate-popup table.wumate-size-chart__table td {
+	padding: 8px 10px;
+	border: 0;
+	border-bottom: 1px solid var(--wumate-border, #E5E7EB);
+	background: none;
+	text-align: center;
+	white-space: nowrap;
+}
+
+.wumate-popup table.wumate-size-chart__table thead th {
+	background: var(--wumate-size-chart-accent, #8932a4);
+	color: #fff;
+	font-weight: 600;
+}
+
+.wumate-popup table.wumate-size-chart__table tbody th {
+	font-weight: 600;
+	text-align: start;
+}
+
+.wumate-popup table.wumate-size-chart__table tbody tr:nth-child(even) {
+	background: var(--wumate-soft, #F1F5F9);
+}
+
+.wumate-popup .wumate-size-chart__note {
+	margin: 12px 0 0;
+	color: var(--wumate-muted, #6B7280);
+	font-size: 13px;
+}
+
+/* "How to measure" guide: image beside the measurement points; the popup
+ * widens only when a guide is shown. */
+.wumate-popup:has(.wumate-size-chart.has-guide) .wumate-popup-inner {
+	max-width: min(760px, 92vw);
+}
+
+.wumate-popup .wumate-size-chart__guide {
+	margin: 0 0 18px;
+}
+
+.wumate-popup .wumate-size-chart__note + .wumate-size-chart__guide,
+.wumate-popup .wumate-size-chart__scroll + .wumate-size-chart__guide {
+	margin: 18px 0 0;
+}
+
+.wumate-popup .wumate-size-chart__guide-title {
+	margin: 0 0 12px;
+	font-size: 1em;
+	font-weight: 700;
+	line-height: 1.3;
+	letter-spacing: .04em;
+	text-transform: uppercase;
+	text-align: center;
+}
+
+.wumate-size-chart__guide-body {
+	display: grid;
+	gap: 16px 20px;
+	align-items: start;
+}
+
+.wumate-size-chart__guide-body.has-image {
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.wumate-popup .wumate-size-chart__guide-figure {
+	margin: 0;
+	border-radius: 8px;
+	overflow: hidden;
+	background: var(--wumate-soft, #F1F5F9);
+	line-height: 0;
+}
+
+.wumate-popup .wumate-size-chart__guide-figure img {
+	display: block;
+	width: 100%;
+	height: auto;
+	max-height: 340px;
+	margin: 0;
+	object-fit: contain;
+}
+
+.wumate-popup dl.wumate-size-chart__points {
+	margin: 0;
+	padding: 0;
+}
+
+.wumate-size-chart__point + .wumate-size-chart__point {
+	margin-top: 12px;
+}
+
+.wumate-popup .wumate-size-chart__point dt {
+	margin: 0 0 3px;
+	color: var(--wumate-size-chart-accent, #8932a4);
+	font-size: 13px;
+	font-weight: 700;
+	line-height: 1.3;
+	letter-spacing: .03em;
+	text-transform: uppercase;
+}
+
+.wumate-popup .wumate-size-chart__point dd {
+	margin: 0;
+	color: var(--wumate-muted, #6B7280);
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+	.wumate-size-chart__guide-body.has-image {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}

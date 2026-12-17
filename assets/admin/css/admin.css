@@ -1,0 +1,1361 @@
+/**
+ * Wumate admin: settings page and Wumate fields on the product edit screen.
+ *
+ * Colors, radii and spacing come from the custom properties below; change
+ * them here instead of in individual rules.
+ */
+
+/* =========================
+   Design tokens
+========================= */
+/* This file only loads on Wumate's settings page and the product edit screen. */
+body {
+	--wumate-primary: #8932a4;
+	--wumate-primary-hover: #722a89;
+	--wumate-primary-soft: #f5edf8;
+	--wumate-primary-line: #dcc3e6;
+	--wumate-text: #1d2327;
+	--wumate-muted: #646970;
+	--wumate-border: #dcdcde;
+	--wumate-border-soft: #f0f0f1;
+	--wumate-bg: #f6f7f7;
+	--wumate-surface: #fff;
+	--wumate-input-border: #c3c4c7;
+	--wumate-success: #008a20;
+	--wumate-warning: #996800;
+	--wumate-warning-soft: #fcf9e8;
+	--wumate-danger: #b32d2e;
+	--wumate-radius: 8px;
+	--wumate-radius-sm: 6px;
+	--wumate-shadow: 0 1px 2px rgba(0, 0, 0, .04);
+	--wumate-shadow-pop: 0 8px 24px rgba(0, 0, 0, .12);
+	--wumate-focus: 0 0 0 2px #fff, 0 0 0 4px var(--wumate-primary);
+	--wumate-adminbar: var(--wp-admin--admin-bar--height, 32px);
+	--wumate-header-h: 60px;
+}
+
+/* =========================
+   Page frame
+========================= */
+.wumate-admin.wrap {
+	margin: 0 0 0 -20px;
+	color: var(--wumate-text);
+}
+
+.wumate-admin .wp-header-end {
+	display: none;
+}
+
+/* Admin notices WordPress moves below the header. */
+.wumate-admin > .notice,
+.wumate-admin > .updated,
+.wumate-admin > .error,
+.wumate-admin form > .notice {
+	margin: 16px 24px 0;
+}
+
+/* Wumate shows its own "Settings saved" message. */
+.toplevel_page_wumate .notice.notice-success.is-dismissible {
+	display: none !important;
+}
+
+.wumate-admin .button-primary,
+.wp-core-ui .wumate-admin .button-primary {
+	background: var(--wumate-primary);
+	border-color: var(--wumate-primary);
+	color: #fff;
+}
+
+.wumate-admin .button-primary:hover,
+.wumate-admin .button-primary:focus,
+.wp-core-ui .wumate-admin .button-primary:hover,
+.wp-core-ui .wumate-admin .button-primary:focus {
+	background: var(--wumate-primary-hover);
+	border-color: var(--wumate-primary-hover);
+	color: #fff;
+}
+
+.wumate-admin .button-primary:focus-visible,
+.wumate-admin .button:focus-visible {
+	box-shadow: var(--wumate-focus);
+	outline: none;
+}
+
+.wp-core-ui .wumate-admin .button:not(.button-primary):not(.button-link):not(.wumate-button-danger):not(.wumate-reset-btn),
+.wp-core-ui .wumate-help-modal .button-secondary {
+	border-color: var(--wumate-primary-line);
+	color: var(--wumate-primary);
+}
+
+.wp-core-ui .wumate-admin .button:not(.button-primary):not(.button-link):not(.wumate-button-danger):not(.wumate-reset-btn):hover,
+.wp-core-ui .wumate-help-modal .button-secondary:hover {
+	border-color: var(--wumate-primary);
+	background: var(--wumate-primary-soft);
+	color: var(--wumate-primary-hover);
+}
+
+.wp-core-ui .wumate-button-danger,
+.wp-core-ui .wumate-admin .wumate-button-danger,
+.wp-core-ui .wumate-help-modal .wumate-button-danger {
+	background: var(--wumate-danger);
+	border-color: var(--wumate-danger);
+	color: #fff;
+}
+
+/* =========================
+   Header (sticky)
+========================= */
+.wumate-header {
+	position: sticky;
+	top: var(--wumate-adminbar);
+	z-index: 100;
+	display: flex;
+	align-items: center;
+	gap: 24px;
+	min-height: var(--wumate-header-h);
+	padding: 0 24px;
+	background: var(--wumate-surface);
+	border-bottom: 1px solid var(--wumate-border);
+	box-sizing: border-box;
+}
+
+.wumate-header__brand {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex: none;
+}
+
+.wumate-logo {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 32px;
+	height: 32px;
+	border-radius: var(--wumate-radius);
+	background: var(--wumate-primary);
+	color: #fff;
+	font-weight: 700;
+	font-size: 17px;
+}
+
+.wumate-admin .wumate-header__title {
+	margin: 0;
+	padding: 0;
+	font-size: 18px;
+	font-weight: 600;
+	line-height: 1.2;
+	color: var(--wumate-text);
+}
+
+.wumate-header__version {
+	padding: 2px 8px;
+	border-radius: 999px;
+	background: var(--wumate-bg);
+	color: var(--wumate-muted);
+	font-size: 12px;
+}
+
+.wumate-header__actions {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-left: auto;
+	flex: none;
+}
+
+.wumate-icon-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 36px;
+	height: 36px;
+	border-radius: var(--wumate-radius-sm);
+	color: var(--wumate-muted);
+	text-decoration: none;
+}
+
+.wumate-icon-btn:hover,
+.wumate-icon-btn:focus {
+	background: var(--wumate-bg);
+	color: var(--wumate-primary);
+}
+
+.wumate-icon-btn:focus-visible {
+	box-shadow: var(--wumate-focus);
+	outline: none;
+}
+
+.wp-core-ui .wumate-admin .wumate-save-btn {
+	min-height: 36px;
+	padding: 0 16px;
+	border-radius: var(--wumate-radius-sm);
+	font-weight: 500;
+}
+
+.wp-core-ui .wumate-admin .wumate-save-btn.is-busy {
+	cursor: progress;
+	opacity: .8;
+}
+
+.wumate-dirty {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	color: var(--wumate-warning);
+	font-size: 13px;
+}
+
+.wumate-dirty[hidden] {
+	display: none;
+}
+
+.wumate-dirty::before {
+	content: "";
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: #dba617;
+}
+
+/* Settings search */
+.wumate-search {
+	position: relative;
+	flex: 1 1 auto;
+	max-width: 440px;
+}
+
+.wumate-search > .dashicons {
+	position: absolute;
+	top: 50%;
+	left: 10px;
+	transform: translateY(-50%);
+	color: var(--wumate-muted);
+	pointer-events: none;
+}
+
+.wumate-admin input.wumate-search__input {
+	width: 100%;
+	height: 36px;
+	margin: 0;
+	padding: 0 32px 0 36px;
+	border: 1px solid transparent;
+	border-radius: var(--wumate-radius);
+	background: var(--wumate-bg);
+	box-shadow: none;
+	font-size: 14px;
+}
+
+.wumate-admin input.wumate-search__input:focus {
+	background: var(--wumate-surface);
+	border-color: var(--wumate-primary);
+	box-shadow: 0 0 0 1px var(--wumate-primary);
+	outline: none;
+}
+
+.wumate-search__hint {
+	position: absolute;
+	top: 50%;
+	right: 10px;
+	transform: translateY(-50%);
+	padding: 0 6px;
+	border: 1px solid var(--wumate-border);
+	border-radius: 4px;
+	background: var(--wumate-surface);
+	color: var(--wumate-muted);
+	font-size: 11px;
+	line-height: 18px;
+	pointer-events: none;
+}
+
+.wumate-search__input:focus ~ .wumate-search__hint,
+.wumate-search__input:not(:placeholder-shown) ~ .wumate-search__hint {
+	display: none;
+}
+
+.wumate-search__results {
+	position: absolute;
+	top: calc(100% + 6px);
+	left: 0;
+	right: 0;
+	z-index: 110;
+	max-height: 360px;
+	overflow-y: auto;
+	padding: 6px;
+	border: 1px solid var(--wumate-border);
+	border-radius: var(--wumate-radius);
+	background: var(--wumate-surface);
+	box-shadow: var(--wumate-shadow-pop);
+}
+
+.wumate-search__results[hidden] {
+	display: none;
+}
+
+.wumate-search__result {
+	display: block;
+	width: 100%;
+	padding: 8px 10px;
+	border: 0;
+	border-radius: var(--wumate-radius-sm);
+	background: transparent;
+	text-align: left;
+	cursor: pointer;
+}
+
+.wumate-search__result:hover,
+.wumate-search__result.is-active {
+	background: var(--wumate-primary-soft);
+}
+
+.wumate-search__result-label {
+	display: block;
+	color: var(--wumate-text);
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.wumate-search__result-where {
+	display: block;
+	margin-top: 2px;
+	color: var(--wumate-muted);
+	font-size: 12px;
+}
+
+.wumate-search__empty {
+	padding: 10px;
+	color: var(--wumate-muted);
+	font-size: 13px;
+}
+
+/* =========================
+   Section navigation
+========================= */
+.wumate-nav {
+	padding: 0 24px;
+	background: var(--wumate-surface);
+	border-bottom: 1px solid var(--wumate-border);
+}
+
+.wumate-nav__list {
+	display: flex;
+	gap: 4px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	overflow-x: auto;
+	scrollbar-width: none;
+}
+
+.wumate-nav__list::-webkit-scrollbar {
+	display: none;
+}
+
+.wumate-nav__list li {
+	flex: none;
+	margin: 0;
+}
+
+.wumate-nav__link {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding: 14px 12px 12px;
+	border-bottom: 2px solid transparent;
+	color: var(--wumate-muted);
+	font-size: 14px;
+	font-weight: 500;
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.wumate-nav__link .dashicons {
+	font-size: 18px;
+	width: 18px;
+	height: 18px;
+}
+
+.wumate-nav__link:hover,
+.wumate-nav__link:focus {
+	color: var(--wumate-text);
+	box-shadow: none;
+}
+
+.wumate-nav__link:focus-visible {
+	outline: 2px solid var(--wumate-primary);
+	outline-offset: -2px;
+}
+
+.wumate-nav__link.is-active {
+	border-bottom-color: var(--wumate-primary);
+	color: var(--wumate-primary);
+}
+
+/* =========================
+   Body, sections, panels
+========================= */
+.wumate-body {
+	max-width: 1280px;
+	padding: 24px;
+	box-sizing: border-box;
+}
+
+.wumate-tab-panel[hidden],
+.wumate-panel[hidden] {
+	display: none;
+}
+
+.wumate-section {
+	display: grid;
+	grid-template-columns: 220px minmax(0, 1fr);
+	gap: 32px;
+	align-items: start;
+}
+
+.wumate-section--single {
+	grid-template-columns: minmax(0, 1fr);
+	max-width: 960px;
+}
+
+.wumate-subnav {
+	position: sticky;
+	top: calc(var(--wumate-adminbar) + var(--wumate-header-h) + 16px);
+}
+
+.wumate-subnav__list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.wumate-subnav__list li {
+	margin: 0 0 2px;
+}
+
+.wumate-subnav__link {
+	display: block;
+	padding: 8px 12px;
+	border-radius: var(--wumate-radius-sm);
+	color: var(--wumate-text);
+	font-size: 13px;
+	text-decoration: none;
+}
+
+.wumate-subnav__link:hover,
+.wumate-subnav__link:focus {
+	background: var(--wumate-surface);
+	color: var(--wumate-primary);
+	box-shadow: none;
+}
+
+.wumate-subnav__link:focus-visible {
+	box-shadow: var(--wumate-focus);
+	outline: none;
+}
+
+.wumate-subnav__link.is-active {
+	background: var(--wumate-primary-soft);
+	color: var(--wumate-primary);
+	font-weight: 600;
+}
+
+.wumate-panel {
+	max-width: 960px;
+}
+
+.wumate-panel__head {
+	margin: 0 0 16px;
+}
+
+.wumate-admin .wumate-panel__title {
+	margin: 0;
+	padding: 0;
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 1.3;
+}
+
+.wumate-panel__desc {
+	margin: 4px 0 0;
+	color: var(--wumate-muted);
+	font-size: 13px;
+}
+
+.wumate-panel__body > h2,
+.wumate-panel__body > h3 {
+	margin: 24px 0 8px;
+	font-size: 15px;
+}
+
+.wumate-empty {
+	max-width: 520px;
+	margin: 40px auto;
+	color: var(--wumate-muted);
+	text-align: center;
+}
+
+.wumate-empty .dashicons {
+	width: 40px;
+	height: 40px;
+	font-size: 40px;
+	color: var(--wumate-border);
+}
+
+/* =========================
+   Field cards (Settings API tables)
+========================= */
+.wumate-admin .wumate-panel .form-table {
+	margin: 0 0 16px;
+	border: 1px solid var(--wumate-border);
+	border-collapse: separate;
+	border-spacing: 0;
+	border-radius: var(--wumate-radius);
+	background: var(--wumate-surface);
+	box-shadow: var(--wumate-shadow);
+	overflow: hidden;
+}
+
+.wumate-admin .wumate-panel .form-table > tbody > tr > th,
+.wumate-admin .wumate-panel .form-table > tbody > tr > td {
+	padding: 16px 20px;
+	border-top: 1px solid var(--wumate-border-soft);
+	vertical-align: top;
+}
+
+.wumate-admin .wumate-panel .form-table > tbody > tr:first-child > th,
+.wumate-admin .wumate-panel .form-table > tbody > tr:first-child > td {
+	border-top: 0;
+}
+
+.wumate-admin .wumate-panel .form-table.is-empty {
+	display: none;
+}
+
+/* Rows hidden by a dependency leave no double border. */
+.wumate-admin .wumate-panel .form-table > tbody > tr[style*="display: none"] + tr > th,
+.wumate-admin .wumate-panel .form-table > tbody > tr[style*="display: none"] + tr > td {
+	border-top: 1px solid var(--wumate-border-soft);
+}
+
+.wumate-admin .wumate-panel .form-table th {
+	width: 34%;
+	padding-top: 22px;
+	color: var(--wumate-text);
+	font-size: 13px;
+	font-weight: 600;
+	line-height: 1.4;
+}
+
+.wumate-admin .wumate-panel .form-table td {
+	font-size: 13px;
+}
+
+/* Full-width rows (field editors, builders) set their own padding inline. */
+.wumate-admin .wumate-panel .form-table > tbody > tr > td[colspan] {
+	padding: 20px !important;
+}
+
+.wumate-admin .wumate-panel .form-table td > .description,
+.wumate-admin .wumate-panel .form-table td .wooast_field + .description {
+	margin-top: 8px;
+	color: var(--wumate-muted);
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+/* A setting that only applies when another one is on. */
+.wumate-admin .wumate-panel .form-table > tbody > tr.wumate-row--dependent > th {
+	position: relative;
+	padding-left: 40px;
+	font-weight: 500;
+}
+
+.wumate-admin .wumate-panel .form-table > tbody > tr.wumate-row--dependent > th::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: 22px;
+	border-left: 2px solid var(--wumate-primary-line);
+}
+
+.wumate-admin .wumate-panel .form-table > tbody > tr.wumate-row--dependent > th,
+.wumate-admin .wumate-panel .form-table > tbody > tr.wumate-row--dependent > td {
+	background: #fcfcfd;
+}
+
+/* Row a search result points to. */
+.wumate-admin .wumate-panel .form-table > tbody > tr > th,
+.wumate-admin .wumate-panel .form-table > tbody > tr > td {
+	transition: background-color .6s ease;
+}
+
+.wumate-admin .wumate-panel .form-table > tbody > tr.wumate-row--found > th,
+.wumate-admin .wumate-panel .form-table > tbody > tr.wumate-row--found > td {
+	background: var(--wumate-warning-soft);
+}
+
+.wumate-admin .wumate-panel .notice.inline {
+	margin: 0 0 16px;
+}
+
+.wumate-admin .wooast_field {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+/* =========================
+   Inputs
+========================= */
+.wooast_field input[type=text],
+.wooast_field input[type=number],
+.wooast_field input[type=url],
+.wooast_field input[type=email],
+.wooast_field input.wumate-datetime,
+.wooast_field input.wumate-time,
+.wooast_field select,
+.wooast_field select.wumate-select,
+.wooast_field textarea {
+	min-height: 36px;
+	margin: 0;
+	padding: 0 10px;
+	border: 1px solid var(--wumate-input-border);
+	border-radius: var(--wumate-radius-sm);
+	background-color: var(--wumate-surface);
+	box-shadow: none;
+	color: var(--wumate-text);
+	font-size: 13px;
+	line-height: 34px;
+}
+
+.wooast_field input[type=text] {
+	width: 100%;
+	max-width: 440px;
+}
+
+.wooast_field select,
+.wooast_field select.wumate-select {
+	min-width: 240px;
+	max-width: 100%;
+	padding-right: 28px;
+}
+
+.wooast_field textarea {
+	width: 100%;
+	padding: 8px 10px;
+	line-height: 1.5;
+}
+
+.wooast_field input.wumate-datetime,
+.wooast_field input.wumate-time {
+	min-width: 220px;
+	max-width: 100%;
+}
+
+.wooast_field input.wumate-number {
+	width: 96px;
+}
+
+.wooast_field input[type=text]:focus,
+.wooast_field input[type=number]:focus,
+.wooast_field input[type=url]:focus,
+.wooast_field input[type=email]:focus,
+.wooast_field input[type=password]:focus,
+.wooast_field input.wumate-datetime:focus,
+.wooast_field input.wumate-time:focus,
+.wooast_field select:focus,
+.wooast_field textarea:focus {
+	border-color: var(--wumate-primary);
+	box-shadow: 0 0 0 1px var(--wumate-primary);
+	outline: none;
+}
+
+.wooast_field input.wumate-color {
+	width: 44px;
+	height: 36px;
+	padding: 3px;
+	border: 1px solid var(--wumate-input-border);
+	border-radius: var(--wumate-radius-sm);
+	background: var(--wumate-surface);
+	cursor: pointer;
+}
+
+.wooast_field .wumate-currency {
+	color: var(--wumate-muted);
+}
+
+/* =========================
+   Switch (checkbox + label)
+========================= */
+/* The checkbox stays focusable (keyboard, screen readers); the label is the
+   visible switch. */
+.wooast_field input[type=checkbox] {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	border: 0;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	clip-path: inset(50%);
+	white-space: nowrap;
+	opacity: 0;
+}
+
+.wooast_field input[type=checkbox] + label {
+	position: relative;
+	display: block;
+	flex: none;
+	width: 40px;
+	height: 22px;
+	border-radius: 999px;
+	background: #a7aaad;
+	cursor: pointer;
+	overflow: hidden;
+	text-indent: -9999px;
+	transition: background-color .2s ease;
+}
+
+.wooast_field input[type=checkbox] + label::after {
+	content: "";
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, .2);
+	transition: transform .2s ease;
+}
+
+.wooast_field input[type=checkbox]:checked + label {
+	background: var(--wumate-primary);
+}
+
+.wooast_field input[type=checkbox]:checked + label::after {
+	transform: translateX(18px);
+}
+
+.wooast_field input[type=checkbox]:focus-visible + label {
+	box-shadow: var(--wumate-focus);
+}
+
+.wooast_field input[type=checkbox]:disabled + label {
+	cursor: wait;
+	opacity: .6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.wooast_field input[type=checkbox] + label,
+	.wooast_field input[type=checkbox] + label::after {
+		transition: none;
+	}
+}
+
+/* =========================
+   Modules screen
+========================= */
+.wumate-modules {
+	max-width: 1200px;
+}
+
+.wumate-modules__intro {
+	display: flex;
+	align-items: flex-end;
+	justify-content: space-between;
+	gap: 16px;
+	margin-bottom: 16px;
+}
+
+.wumate-admin .wumate-modules__title {
+	margin: 0;
+	padding: 0;
+	font-size: 20px;
+	font-weight: 600;
+}
+
+.wumate-modules__lead {
+	margin: 4px 0 0;
+	color: var(--wumate-muted);
+}
+
+.wumate-modules__summary {
+	margin: 0;
+	color: var(--wumate-muted);
+	font-size: 13px;
+}
+
+.wumate-modules__summary strong {
+	color: var(--wumate-text);
+}
+
+.wumate-modules__toolbar {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin-bottom: 8px;
+}
+
+.wumate-module-search {
+	position: relative;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex: 1 1 260px;
+	max-width: 420px;
+}
+
+.wumate-module-search .dashicons {
+	position: absolute;
+	left: 10px;
+	color: var(--wumate-muted);
+	pointer-events: none;
+}
+
+.wumate-admin .wumate-module-search input.wumate-module-search__input {
+	flex: 1;
+	min-width: 0;
+	height: 36px;
+	margin: 0;
+	padding: 0 12px 0 36px;
+	border: 1px solid var(--wumate-input-border);
+	border-radius: var(--wumate-radius);
+	box-shadow: none;
+	font-size: 14px;
+}
+
+.wumate-admin .wumate-module-search input.wumate-module-search__input:focus {
+	border-color: var(--wumate-primary);
+	box-shadow: 0 0 0 1px var(--wumate-primary);
+	outline: none;
+}
+
+.wumate-module-search__count {
+	flex: none;
+	color: var(--wumate-muted);
+	font-size: 12px;
+}
+
+.wumate-module-search__empty {
+	margin: 24px 0;
+	color: var(--wumate-muted);
+}
+
+.wumate-segmented {
+	display: inline-flex;
+	padding: 3px;
+	border-radius: var(--wumate-radius);
+	background: #ebebed;
+}
+
+.wumate-segmented__btn {
+	padding: 5px 14px;
+	border: 0;
+	border-radius: var(--wumate-radius-sm);
+	background: transparent;
+	color: var(--wumate-muted);
+	font-size: 13px;
+	cursor: pointer;
+}
+
+.wumate-segmented__btn:hover {
+	color: var(--wumate-text);
+}
+
+.wumate-segmented__btn.is-active {
+	background: var(--wumate-surface);
+	box-shadow: var(--wumate-shadow);
+	color: var(--wumate-text);
+	font-weight: 600;
+}
+
+.wumate-segmented__btn:focus-visible {
+	box-shadow: var(--wumate-focus);
+	outline: none;
+}
+
+.wumate-module-group[hidden],
+.wumate-module-card[hidden] {
+	display: none;
+}
+
+.wumate-admin .wumate-module-group__title {
+	margin: 24px 0 10px;
+	color: var(--wumate-muted);
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: .04em;
+	text-transform: uppercase;
+}
+
+.wumate-module-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+	gap: 12px;
+}
+
+.wumate-module-card {
+	display: flex;
+	flex-direction: column;
+	padding: 16px;
+	border: 1px solid var(--wumate-border);
+	border-radius: 10px;
+	background: var(--wumate-surface);
+	box-shadow: var(--wumate-shadow);
+	transition: border-color .15s ease, box-shadow .15s ease;
+}
+
+.wumate-module-card:hover {
+	border-color: #c3c4c7;
+}
+
+.wumate-module-card.is-on {
+	border-color: var(--wumate-primary-line);
+}
+
+.wumate-module-card.is-busy {
+	opacity: .7;
+}
+
+.wumate-module-card__top {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+}
+
+.wumate-module-card__icon.dashicons {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 36px;
+	height: 36px;
+	border-radius: var(--wumate-radius);
+	background: var(--wumate-bg);
+	color: var(--wumate-muted);
+	font-size: 20px;
+}
+
+.wumate-module-card.is-on .wumate-module-card__icon {
+	background: var(--wumate-primary-soft);
+	color: var(--wumate-primary);
+}
+
+.wumate-admin .wumate-module-name {
+	margin: 12px 0 4px;
+	color: var(--wumate-text);
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.wumate-module-card__desc {
+	flex: 1 1 auto;
+	margin: 0;
+	color: var(--wumate-muted);
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+.wumate-module-card__foot {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	min-height: 24px;
+	margin-top: 14px;
+	padding-top: 12px;
+	border-top: 1px solid var(--wumate-border-soft);
+}
+
+.wumate-module-status {
+	padding: 2px 8px;
+	border-radius: 999px;
+	background: var(--wumate-bg);
+	color: var(--wumate-muted);
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.wumate-module-status.is-enabled {
+	background: var(--wumate-primary-soft);
+	color: var(--wumate-primary);
+}
+
+.wumate-module-card__settings {
+	color: var(--wumate-primary);
+	font-size: 13px;
+	font-weight: 500;
+	text-decoration: none;
+}
+
+.wumate-module-card__settings:hover,
+.wumate-module-card__settings:focus {
+	color: var(--wumate-primary-hover);
+	text-decoration: underline;
+}
+
+.wumate-module-card__note {
+	color: var(--wumate-muted);
+	font-size: 12px;
+}
+
+/* =========================
+   Toast
+========================= */
+.wumate-toast {
+	position: fixed;
+	right: 24px;
+	bottom: 24px;
+	z-index: 100000;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	max-width: 360px;
+	padding: 12px 16px;
+	border-radius: var(--wumate-radius);
+	background: #1d2327;
+	box-shadow: var(--wumate-shadow-pop);
+	color: #fff;
+	font-size: 13px;
+	opacity: 0;
+	transform: translateY(8px);
+	transition: opacity .2s ease, transform .2s ease;
+}
+
+.wumate-toast[hidden] {
+	display: none;
+}
+
+.wumate-toast.is-visible {
+	opacity: 1;
+	transform: none;
+}
+
+.wumate-toast .dashicons {
+	color: #68de7c;
+}
+
+.wumate-toast.is-error {
+	background: var(--wumate-danger);
+}
+
+.wumate-toast.is-error .dashicons {
+	color: #fff;
+}
+
+/* =========================
+   Dialogs
+========================= */
+.wumate-help-modal {
+	position: fixed;
+	inset: 0;
+	z-index: 100001;
+	display: none;
+}
+
+.wumate-help-modal.is-open {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.wumate-help-modal__overlay {
+	position: absolute;
+	inset: 0;
+	background: rgba(0, 0, 0, .45);
+}
+
+.wumate-help-modal__dialog {
+	position: relative;
+	width: min(480px, calc(100% - 40px));
+	margin: 20px;
+	padding: 20px;
+	border-radius: 12px;
+	background: #fff;
+	box-shadow: 0 10px 40px rgba(0, 0, 0, .25);
+}
+
+.wumate-help-modal__header strong {
+	display: block;
+	padding-right: 32px;
+	font-size: 16px;
+}
+
+.wumate-help-modal__close {
+	position: absolute;
+	top: 12px;
+	right: 12px;
+	width: 32px;
+	height: 32px;
+	border: none;
+	border-radius: var(--wumate-radius-sm);
+	background: transparent;
+	color: var(--wumate-muted);
+	font-size: 24px;
+	line-height: 1;
+	cursor: pointer;
+	rotate: 45deg;
+}
+
+.wumate-help-modal__close:hover {
+	background: var(--wumate-bg);
+}
+
+.wumate-help-modal__content {
+	color: #3c434a;
+	font-size: 13px;
+	line-height: 1.6;
+}
+
+.wumate-reset-actions {
+	display: flex;
+	justify-content: flex-end;
+	gap: 8px;
+	margin-top: 16px;
+}
+
+.wumate-reset-status {
+	margin-top: 10px;
+	color: #3c434a;
+	font-size: 13px;
+}
+
+/* =========================
+   Media gallery (payment logos)
+========================= */
+.wumate-media-gallery-preview {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	width: 100%;
+}
+
+.wumate-media-gallery-thumb img {
+	max-width: 60px;
+	height: auto;
+	padding: 2px;
+	border: 1px solid var(--wumate-border);
+	border-radius: 4px;
+	background: #fff;
+}
+
+/* =========================
+   Trust badge list (drag to reorder)
+========================= */
+.wumate-trust-list__items {
+	max-width: 560px;
+	margin: 10px 0;
+}
+
+.wumate-trust-item {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin: 0 0 6px;
+	padding: 8px 10px;
+	border: 1px solid var(--wumate-border);
+	border-radius: var(--wumate-radius-sm);
+	background: var(--wumate-surface);
+}
+
+.wumate-trust-item.ui-sortable-helper {
+	box-shadow: var(--wumate-shadow-pop);
+}
+
+.wumate-trust-item__handle {
+	color: var(--wumate-muted);
+	cursor: move;
+}
+
+.wumate-trust-item__icon {
+	display: inline-flex;
+	width: 24px;
+	height: 24px;
+	color: var(--wumate-primary);
+}
+
+.wumate-trust-item__icon svg,
+.wumate-trust-item__icon img {
+	width: 24px;
+	height: 24px;
+	object-fit: contain;
+}
+
+.wumate-trust-item .wumate-trust-item__label {
+	flex: 1 1 auto;
+	min-width: 0;
+	padding: 4px 8px;
+	border: 1px solid var(--wumate-input-border);
+	border-radius: 4px;
+	background: #fff;
+}
+
+.wumate-trust-item__remove {
+	color: var(--wumate-danger);
+	cursor: pointer;
+}
+
+.wumate-trust-add .dashicons {
+	margin-top: -2px;
+	vertical-align: middle;
+}
+
+/* =========================
+   Tools
+========================= */
+.wumate-tools {
+	grid-template-columns: minmax(0, 1fr);
+}
+
+.wumate-tools__file {
+	max-width: 100%;
+}
+
+/* =========================
+   Medium screens: sidebar becomes a row of chips
+========================= */
+@media screen and (max-width: 1080px) {
+	.wumate-section {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 16px;
+	}
+
+	.wumate-subnav {
+		position: static;
+	}
+
+	.wumate-subnav__list {
+		display: flex;
+		gap: 6px;
+		overflow-x: auto;
+		padding-bottom: 4px;
+		scrollbar-width: thin;
+	}
+
+	.wumate-subnav__list li {
+		flex: none;
+		margin: 0;
+	}
+
+	.wumate-subnav__link {
+		border: 1px solid var(--wumate-border);
+		background: var(--wumate-surface);
+		white-space: nowrap;
+	}
+
+	.wumate-subnav__link.is-active {
+		border-color: var(--wumate-primary-line);
+	}
+}
+
+/* =========================
+   Small screens
+========================= */
+@media screen and (max-width: 782px) {
+	.wumate-admin.wrap {
+		margin-left: -10px;
+	}
+
+	.wumate-admin {
+		--wumate-adminbar: 46px;
+	}
+
+	.wumate-header {
+		flex-wrap: wrap;
+		gap: 10px 12px;
+		padding: 10px 16px;
+	}
+
+	.wumate-search {
+		order: 3;
+		flex-basis: 100%;
+		max-width: none;
+	}
+
+	.wumate-search__hint {
+		display: none;
+	}
+
+	.wumate-dirty {
+		display: none;
+	}
+
+	.wumate-nav {
+		padding: 0 8px;
+	}
+
+	.wumate-body {
+		padding: 16px;
+	}
+
+	.wumate-modules__intro {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.wumate-admin .wumate-panel .form-table,
+	.wumate-admin .wumate-panel .form-table > tbody,
+	.wumate-admin .wumate-panel .form-table > tbody > tr,
+	.wumate-admin .wumate-panel .form-table > tbody > tr > th,
+	.wumate-admin .wumate-panel .form-table > tbody > tr > td {
+		display: block;
+		width: 100%;
+		max-width: 100%;
+		box-sizing: border-box;
+	}
+
+	.wumate-admin .wumate-panel .form-table > tbody > tr > th {
+		padding: 14px 16px 4px;
+	}
+
+	.wumate-admin .wumate-panel .form-table > tbody > tr > td {
+		padding: 4px 16px 14px;
+		border-top: 0;
+	}
+
+	.wumate-admin .wumate-panel .form-table > tbody > tr.wumate-row--dependent > th {
+		padding-left: 32px;
+	}
+
+	.wumate-admin .wumate-panel .form-table > tbody > tr.wumate-row--dependent > td {
+		padding-left: 32px;
+	}
+
+	.wumate-admin .wumate-panel .form-table > tbody > tr.wumate-row--dependent > th::before {
+		left: 16px;
+	}
+
+	.wooast_field select,
+	.wooast_field select.wumate-select,
+	.wooast_field input.wumate-datetime,
+	.wooast_field input.wumate-time {
+		min-width: 0;
+		width: 100%;
+	}
+
+	.wumate-admin .wumate-repeater,
+	.wumate-admin .wumate-repeater__item {
+		max-width: 100%;
+		min-width: 0;
+	}
+
+	.wumate-tools__card {
+		padding: 14px 16px;
+	}
+
+	.wumate-recommended__state {
+		white-space: normal;
+		border-radius: 6px;
+	}
+}
+
+/* The admin bar stops being fixed below 600px. */
+@media screen and (max-width: 600px) {
+	.wumate-header {
+		position: static;
+	}
+}

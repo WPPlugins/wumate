@@ -1,0 +1,120 @@
+/* Wumate — Countdown Timer */
+.wumate-countdown {
+	--wumate-countdown-accent: #d6336c;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+	box-sizing: border-box;
+	width: 100%;
+	margin: 0 0 1em;
+	color: #111827;
+	font-size: 14px;
+	line-height: 1.3;
+}
+
+.wumate-countdown__label {
+	font-weight: 600;
+	color: var(--wumate-countdown-accent);
+}
+
+/* Digital clock */
+.wumate-countdown__clock {
+	display: inline-flex;
+	gap: 6px;
+}
+
+.wumate-countdown__unit {
+	display: inline-flex;
+	flex-direction: column;
+	align-items: center;
+	min-width: 46px;
+	padding: 6px 4px 5px;
+	border-radius: 8px;
+	background: var(--wumate-countdown-accent);
+	color: #fff;
+}
+
+.wumate-countdown__num {
+	font-size: 18px;
+	font-weight: 700;
+	font-variant-numeric: tabular-nums;
+	line-height: 1.1;
+}
+
+.wumate-countdown__unit-label {
+	font-size: 10px;
+	letter-spacing: .02em;
+	text-transform: uppercase;
+}
+
+/* Progress bar */
+.wumate-countdown--bar {
+	display: grid;
+	grid-template-columns: 1fr auto;
+}
+
+.wumate-countdown__text {
+	font-weight: 700;
+	font-variant-numeric: tabular-nums;
+	text-align: end;
+}
+
+.wumate-countdown__bar {
+	grid-column: 1 / -1;
+	display: block;
+	height: 8px;
+	overflow: hidden;
+	border-radius: 999px;
+	background: #f1f5f9;
+}
+
+.wumate-countdown__fill {
+	display: block;
+	height: 100%;
+	border-radius: inherit;
+	background: var(--wumate-countdown-accent);
+	transition: width 1s linear;
+}
+
+/* Product cards: compact */
+.wumate-countdown--loop {
+	justify-content: center;
+	gap: 4px 6px;
+	margin: .4em 0 .6em;
+	font-size: 12px;
+}
+
+.wumate-countdown--loop .wumate-countdown__label {
+	flex-basis: 100%;
+	text-align: center;
+}
+
+.wumate-countdown--loop .wumate-countdown__clock {
+	gap: 3px;
+}
+
+.wumate-countdown--loop .wumate-countdown__unit {
+	min-width: 34px;
+	padding: 3px 2px;
+	border-radius: 6px;
+}
+
+.wumate-countdown--loop .wumate-countdown__num {
+	font-size: 13px;
+}
+
+.wumate-countdown--loop .wumate-countdown__unit-label {
+	font-size: 8px;
+}
+
+.wumate-countdown--loop.wumate-countdown--bar .wumate-countdown__label {
+	flex-basis: auto;
+	text-align: start;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.wumate-countdown__fill {
+		transition: none;
+	}
+}

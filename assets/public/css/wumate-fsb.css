@@ -1,0 +1,69 @@
+/* Wumate — Free shipping progress bar. */
+.wumate-live[hidden] {
+	display: none !important;
+}
+
+.wumate-fsb {
+	clear: both;
+	width: 100%;
+	margin: 0 0 1.25em;
+	padding: 0;
+	text-align: start;
+}
+
+.wumate-fsb .wumate-fsb__message {
+	margin: 0 0 .5em;
+	font-size: .95em;
+	line-height: 1.45;
+}
+
+.wumate-fsb__amount {
+	font-weight: 700;
+	white-space: nowrap;
+}
+
+.wumate-fsb__track {
+	position: relative;
+	overflow: hidden;
+	height: 8px;
+	border-radius: 999px;
+	background: rgba(0, 0, 0, .08);
+}
+
+.wumate-fsb__fill {
+	display: block;
+	height: 100%;
+	max-width: 100%;
+	border-radius: inherit;
+	background: var(--wumate-fsb-fill, #8932a4);
+	transition: width .6s ease, background-color .3s ease;
+}
+
+.wumate-fsb.is-done .wumate-fsb__fill {
+	background: var(--wumate-fsb-done, #16a34a);
+}
+
+/* Compact in the mini-cart and side panel. */
+.wumate-fsb--minicart,
+.wumate-fsb--panel {
+	margin: 0 0 1em;
+	font-size: .9em;
+}
+
+.wumate-cart-panel .wumate-fsb--panel {
+	padding: 0 0 1em;
+	border-bottom: 1px solid rgba(0, 0, 0, .08);
+}
+
+/* Theme drawers without inner side padding (StoreX / StoreCart header cart). */
+.cart-menu .wumate-fsb--minicart {
+	box-sizing: border-box;
+	padding: 16px 20px 0;
+	margin-bottom: .25em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.wumate-fsb__fill {
+		transition: none;
+	}
+}
